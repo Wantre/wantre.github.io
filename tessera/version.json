@@ -1,0 +1,35 @@
+{
+ "version": "0.2.0",
+ "date": "2026-12-26",
+ "url": "https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe",
+ "taille": 22333440,
+ "sha256": "95618873f4c656687b683e635041e2dde1da69fae5f37a17ca2a12edae3b3400",
+ "titre": {
+  "fr": "Une vraie application, et le contrôle à distance",
+  "en": "A real app, and remote control"
+ },
+ "notes": {
+  "fr": [
+   "À distance : pilote un autre PC avec un identifiant et un mot de passe, à la main ou avec ton IA. Celui qui partage choisit les droits et coupe quand il veut.",
+   "Partager : un bouton prépare le message pour quelqu’un, ou les instructions pour une IA. Le code dure une fois, une heure, un jour, ou sans limite.",
+   "Une vraie fenêtre Windows, avec son ouverture animée. Plus de terminal ni d’onglet de navigateur.",
+   "Installation guidée : si Docker manque, Tessera l’installe avec toi.",
+   "À la fermeture, tout arrêter, mettre en veille ou laisser tourner : c’est toi qui choisis.",
+   "La 3D marche dans la machine : WebGL, WebGPU, OpenGL et Vulkan, avec un mode jeu.",
+   "Missions planifiées, et un panneau Activité qui montre qui a travaillé et combien de jetons ont servi.",
+   "Mises à jour en un clic, vérifiées avant d’être installées.",
+   "Nouveau logo : un T dont une tesselle s’est détachée, celle que tu prends en main."
+  ],
+  "en": [
+   "Remote: drive another PC with an ID and a password, by hand or with your AI. Whoever shares picks the permissions and can cut the link at any time.",
+   "Share: one button prepares the message for a person, or the instructions for an AI. The code lasts one use, one hour, one day, or until you reset it.",
+   "A real Windows window with an animated opening. No more terminal or browser tab.",
+   "Guided setup: if Docker is missing, Tessera installs it with you.",
+   "When you close it: stop everything, sleep, or keep running. Your choice.",
+   "3D works inside the machine: WebGL, WebGPU, OpenGL and Vulkan, with a game mode.",
+   "Scheduled missions, and an Activity panel showing who worked and how many tokens were used.",
+   "One-click updates, checked before they are installed.",
+   "New logo: a T with one tile broken loose, the one you take in hand."
+  ]
+ }
+}

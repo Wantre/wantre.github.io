@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en" class="sans-js" data-racine="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessera: give your AI a computer</title>
+<meta name="description" content="An isolated computer that Claude, ChatGPT, Gemini or a local model drives while you watch. Take over with one move. Free, for Windows.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://wantre.github.io/tessera/en/">
+<link rel="alternate" hreflang="fr" href="https://wantre.github.io/tessera/">
+<link rel="alternate" hreflang="en" href="https://wantre.github.io/tessera/en/">
+<link rel="alternate" hreflang="x-default" href="https://wantre.github.io/tessera/en/">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tessera">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Tessera: give your AI a computer">
+<meta property="og:description" content="An isolated computer that Claude, ChatGPT, Gemini or a local model drives while you watch. Take over with one move. Free, for Windows.">
+<meta property="og:url" content="https://wantre.github.io/tessera/en/">
+<meta property="og:image" content="https://wantre.github.io/tessera/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tessera: a marble sphere made of small squares">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fonts/texte.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<script>document.documentElement.classList.remove('sans-js')</script>
+<script type="module" src="../js/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tessera","description":"An isolated computer that Claude, ChatGPT, Gemini or a local model drives while you watch. Take over with one move. Free, for Windows.","url":"https://wantre.github.io/tessera/en/","image":"https://wantre.github.io/tessera/og-en.png","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Wantre","url":"https://github.com/Wantre"},"downloadUrl":"https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe","license":"https://wantre.github.io/tessera/en/licence/"}</script>
+</head>
+<body>
+<a class="saut" href="#contenu">Skip to content</a>
+<header id="tete">
+  <a class="marque" href="../en/" aria-label="Tessera, home"><svg width="25" height="25" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 178"><rect x="0" y="0" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="37" y="0" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="74" y="0" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="111" y="0" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="74" y="37" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="74" y="74" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="74" y="111" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="74" y="148" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="148" y="37" width="30" height="30" rx="6" fill="#ffb86b"/></svg>Tessera</a>
+  <nav aria-label="Main">
+    <a class="large" href="../en/#distance">Remote</a>
+    <a class="large" href="../en/#modeles">Local models</a>
+    <a class="large" href="../en/#securite">Security</a>
+    <a href="../en/guide/">Guide</a>
+    <a href="../en/nouveautes/">What’s new</a>
+    <a href="../" hreflang="fr" lang="fr">Français</a>
+  </nav>
+  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Download</a>
+  <button id="menu" aria-label="Menu" aria-expanded="false"><svg class="glyphe" viewBox="0 0 19 19" width="22" height="22" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM4 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/></svg></button>
+</header>
+<canvas id="mosaique" aria-hidden="true"></canvas>
+<main id="contenu">
+
+<section class="scene" id="accueil" data-scene="sphere" style="--h:170">
+  <div class="plateau">
+    <div class="ancre"><noscript><img class="repli" src="../media/repli-sphere.webp" alt=""></noscript></div>
+    <div class="reticule" aria-hidden="true"><span><b>Your AI</b><small>0 / 0</small></span></div>
+    <div class="texte">
+      <h1>Give your AI a computer. Take it back any time.</h1>
+      <p class="grand">Tessera opens an isolated machine on your PC, and your AI drives it while you watch: screen, browser, terminal, files. Move the mouse and you are driving.</p>
+      <div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Download for Windows</a><a class="btn" href="../en/guide/">Read the guide</a></div>
+      <p class="note" style="margin-top:16px"><span data-version></span>Free. Windows 10 and 11.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="film" data-scene="ecran" style="--h:190">
+  <div class="plateau">
+    <h2>Claude writes a page, opens it and tries it out</h2>
+    <div class="ancre cadre"><video class="net" muted loop playsinline preload="none" poster="../media/film.webp" width="1280" height="720" aria-label="Tessera screen recording: Claude writes a web page, opens it in the browser, moves the mouse over it, then opens a terminal"><source src="../media/film.mp4" type="video/mp4"></video></div>
+    <div class="sous-film"><p class="note">Prepared demo, filmed at real speed. Every move goes through the tools a connected AI is given.</p><button id="lecture" hidden>Pause</button></div>
+  </div>
+</section>
+
+<section class="scene duo" id="prise" data-scene="ecran" style="--h:300">
+  <div class="plateau">
+    <div class="texte">
+      <h2>Touch the screen and it’s yours</h2>
+      <ol class="pas">
+        <li data-des="0" class="on"><h3>The AI works</h3><p>The frame is blue. You see its cursor, what it aims at and what it just did.</p></li>
+        <li data-des=".34"><h3>You click</h3><p>The frame turns amber and the AI waits. No button to look for, no lost move.</p></li>
+        <li data-des=".68"><h3>It picks up again</h3><p>A few seconds after your last move, it looks at the screen and carries on. To freeze everything, press Pause.</p></li>
+      </ol>
+    </div>
+    <div class="ancre cadre ia">
+      <div class="etat" aria-hidden="true"><svg class="glyphe" viewBox="0 0 19 19" width="22" height="22" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM16 0h3v3h-3zM8 4h3v3h-3zM4 8h3v3h-3zM12 8h3v3h-3zM8 12h3v3h-3zM0 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="0.42" d="M4 0h3v3h-3zM12 0h3v3h-3zM0 4h3v3h-3zM16 4h3v3h-3zM0 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3zM12 16h3v3h-3z"/><path opacity="1.00" d="M8 0h3v3h-3zM4 4h3v3h-3zM12 4h3v3h-3zM0 8h3v3h-3zM8 8h3v3h-3zM16 8h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM8 16h3v3h-3z"/></svg><svg class="glyphe" viewBox="0 0 19 19" width="22" height="22" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM4 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM8 4h3v3h-3zM16 4h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM0 12h3v3h-3zM8 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM4 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M8 0h3v3h-3zM4 4h3v3h-3zM12 4h3v3h-3zM0 8h3v3h-3zM16 8h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM8 16h3v3h-3z"/></svg><span><b>Claude</b> is driving</span><span hidden><b>You are driving</b></span><span hidden><b>Claude</b> picks up again</span></div>
+      <img class="net" src="../media/machine.webp" width="1280" height="800" loading="lazy" alt="The isolated machine’s screen: a browser shows a sphere of small squares parting under the cursor">
+      <div class="reticule" aria-hidden="true" style="--x:61.7;--y:61"><span><b>Claude</b><small>790 / 488</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="dense" id="brancher">
+  <div class="chapo"><h2>Connect the AI you already use</h2><p class="grand">They all get the same tools: look, click, type, browse, read and write files. The app gives you the line to copy, with your access key in it.</p></div>
+  <div data-onglets>
+    <div class="onglets" role="tablist" aria-label="Pick an AI" hidden>
+      <button role="tab" id="o1" aria-controls="p1">Claude Code</button><button role="tab" id="o2" aria-controls="p2">Claude (desktop)</button><button role="tab" id="o3" aria-controls="p3">ChatGPT and Codex</button><button role="tab" id="o4" aria-controls="p4">Gemini CLI</button><button role="tab" id="o5" aria-controls="p5">Cursor, LM Studio</button><button role="tab" id="o6" aria-controls="p6">Grok</button><button role="tab" id="o7" aria-controls="p7">Your own code</button>
+    </div>
+    <div class="panneau" role="tabpanel" id="p1" aria-labelledby="o1"><h3>Claude Code</h3><p>In a terminal on your PC.</p><pre tabindex="0"><code>claude mcp add --transport http tessera http://127.0.0.1:7777/mcp --header "Authorization: Bearer YOUR_KEY"</code></pre><div class="rang"><p class="note">Replace the key with yours, from Tessera’s Connexions panel.</p><button class="btn" data-copie hidden>Copy</button></div></div>
+    <div class="panneau" role="tabpanel" id="p2" aria-labelledby="o2"><h3>Claude (desktop)</h3><p>Settings, Developer, Edit config. Add this, then restart Claude.</p><pre tabindex="0"><code>{
+  "mcpServers": {
+    "tessera": {
+      "command": "docker",
+      "args": ["exec", "-i", "tessera", "tessera", "mcp-stdio"]
+    }
+  }
+}</code></pre><div class="rang"><p class="note">No key to copy in this case.</p><button class="btn" data-copie hidden>Copy</button></div></div>
+    <div class="panneau" role="tabpanel" id="p3" aria-labelledby="o3"><h3>ChatGPT and Codex</h3><p>In <code>~/.codex/config.toml</code></p><pre tabindex="0"><code>[mcp_servers.tessera]
+url = "http://127.0.0.1:7777/mcp"
+http_headers = { "Authorization" = "Bearer YOUR_KEY" }
+tool_timeout_sec = 120</code></pre><div class="rang"><p class="note">ChatGPT in a browser cannot reach your PC: use the desktop app.</p><button class="btn" data-copie hidden>Copy</button></div></div>
+    <div class="panneau" role="tabpanel" id="p4" aria-labelledby="o4"><h3>Gemini CLI</h3><p>In <code>~/.gemini/settings.json</code></p><pre tabindex="0"><code>{
+  "mcpServers": {
+    "tessera": {
+      "httpUrl": "http://127.0.0.1:7777/mcp",
+      "headers": { "Authorization": "Bearer YOUR_KEY" },
+      "timeout": 120000
+    }
+  }
+}</code></pre><div class="rang"><p class="note">Replace the key with yours, from Tessera’s Connexions panel.</p><button class="btn" data-copie hidden>Copy</button></div></div>
+    <div class="panneau" role="tabpanel" id="p5" aria-labelledby="o5"><h3>Cursor, LM Studio</h3><p>Cursor: <code>~/.cursor/mcp.json</code>. LM Studio: Program tab, Install, Edit mcp.json.</p><pre tabindex="0"><code>{
+  "mcpServers": {
+    "tessera": {
+      "url": "http://127.0.0.1:7777/mcp",
+      "headers": { "Authorization": "Bearer YOUR_KEY" }
+    }
+  }
+}</code></pre><div class="rang"><p class="note">Replace the key with yours, from Tessera’s Connexions panel.</p><button class="btn" data-copie hidden>Copy</button></div></div>
+    <div class="panneau" role="tabpanel" id="p6" aria-labelledby="o6"><h3>Grok</h3><p>In <code>~/.grok/config.toml</code></p><pre tabindex="0"><code>[mcp_servers.tessera]
+url = "http://127.0.0.1:7777/mcp"
+headers = { "Authorization" = "Bearer YOUR_KEY" }</code></pre><div class="rang"><p class="note">Replace the key with yours, from Tessera’s Connexions panel.</p><button class="btn" data-copie hidden>Copy</button></div></div>
+    <div class="panneau" role="tabpanel" id="p7" aria-labelledby="o7"><h3>Your own code</h3><p>One request per tool. Here: open a terminal and type a command.</p><pre tabindex="0"><code>curl http://127.0.0.1:7777/api/outil/act \
+  -H "Authorization: Bearer YOUR_KEY" \
+  -d '{"steps":[{"do":"open","app":"terminal"},{"do":"type","text":"echo hello\n"}]}'</code></pre><div class="rang"><p class="note">The list of tools is in the guide.</p><button class="btn" data-copie hidden>Copy</button></div></div>
+  </div>
+  <div class="liste-ia">
+    <div><h3>Or give it a mission here</h3><p>Add your Claude, OpenAI, Gemini, Mistral or compatible key and write your request in Tessera. You can also dictate it.</p></div>
+    <div><h3>Backup when it gets stuck</h3><p>A local model leads. If it goes round in circles, a stronger model of your choice steps in.</p></div>
+    <div><h3>A check at the end</h3><p>Before it says “done”, a second look checks the result without relying on the first AI’s account.</p></div>
+  </div>
+</section>
+
+<section class="scene duo" id="modeles" data-scene="modele" style="--h:200">
+  <div class="plateau">
+    <div class="texte">
+      <h2>Models bigger than your graphics card</h2>
+      <p class="intro">Tessera spreads the model across graphics card, RAM and SSD. Set your PC and the squares follow.</p>
+      <form class="reglages" onsubmit="return false">
+        <fieldset><legend>Graphics card memory, in GB</legend><div class="segs"><label><input type="radio" name="vram" value="0"><span>None</span></label><label><input type="radio" name="vram" value="4"><span>4</span></label><label><input type="radio" name="vram" value="6"><span>6</span></label><label><input type="radio" name="vram" value="8" checked><span>8</span></label><label><input type="radio" name="vram" value="10"><span>10</span></label><label><input type="radio" name="vram" value="12"><span>12</span></label><label><input type="radio" name="vram" value="16"><span>16</span></label><label><input type="radio" name="vram" value="24"><span>24</span></label></div></fieldset>
+        <fieldset><legend>RAM, in GB</legend><div class="segs"><label><input type="radio" name="ram" value="8"><span>8</span></label><label><input type="radio" name="ram" value="16"><span>16</span></label><label><input type="radio" name="ram" value="24"><span>24</span></label><label><input type="radio" name="ram" value="32" checked><span>32</span></label><label><input type="radio" name="ram" value="48"><span>48</span></label><label><input type="radio" name="ram" value="64"><span>64</span></label></div></fieldset>
+        <div><label class="nom" id="s-choix" for="s-modele">Suggested for this PC</label><select id="s-modele"></select></div>
+      </form>
+      <div id="verdict" role="status" data-v="0"><b>Qwen4 35B-A3B</b><p>With an 8 GB graphics card and 32 GB of RAM. Estimated 9 to 18 tokens per second.</p></div>
+      <p class="note">Estimates, not measurements. On your PC, “Accorder à mon PC” finds the best setting by measuring.</p>
+    </div>
+    <div class="ancre"><div class="lot" style="--c:var(--carte)"><i></i>Graphics card <span></span></div><div class="lot" style="--c:var(--ram)"><i></i>RAM <span></span></div><div class="lot" style="--c:var(--ssd)"><i></i>SSD <span></span></div></div>
+  </div>
+</section>
+
+
+<section class="scene" id="distance" data-scene="liaison" style="--h:360">
+  <div class="plateau">
+    <div class="haut"><h2>Drive another PC, you or your AI</h2><p class="grand">Tessera on both computers, an ID, a password. To help someone out or get back to your own desktop.</p></div>
+    <div class="ancre"><noscript><img class="repli" src="../media/repli-liaison.webp" alt="" style="object-fit:contain"></noscript><span class="bout g">You</span><span class="bout d">The other PC</span></div>
+    <ol class="pas">
+      <li data-des="0" class="on"><h3>Share two codes</h3><p>The other PC shows its codes, valid once, for a day or with no limit. One button prepares the message to send you.</p></li>
+      <li data-des=".24"><h3>Take the mouse</h3><p>Its screen, your mouse, your keyboard. The link is direct when the network allows it, relayed otherwise.</p></li>
+      <li data-des=".5"><h3>Or hand it to your AI</h3><p>Share the instructions with it and it connects by itself. Claude, ChatGPT or your local model then act on that PC.</p></li>
+      <li data-des=".78"><h3>Cut it off any time</h3><p>A banner stays on the shared computer for the whole session. One click and everything stops.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="dense" id="droits">
+  <div class="colonnes">
+    <div><h2 style="font-size:clamp(34px,4.1vw,66px)">Whoever shares decides</h2><p class="grand" style="margin-top:24px">Everything is encrypted end to end: the relay carries the link without being able to read it. Remote mode is made for desktop work and support, not for gaming.</p></div>
+    <table class="tableau droits"><tbody>
+      <tr><th scope="row">See the screen</th><td>Watch, without touching anything.</td></tr>
+      <tr><th scope="row">Mouse and keyboard</th><td>Act on your behalf.</td></tr>
+      <tr><th scope="row">Files</th><td>Send and fetch them.</td></tr>
+      <tr><th scope="row">Commands</th><td>Run them on your PC. Only for someone you trust.</td></tr>
+      <tr><th scope="row">AI allowed</th><td>Accept or refuse that an AI takes the controls.</td></tr>
+    </tbody></table>
+  </div>
+  <figure class="fenetre"><img src="../media/distance.webp" width="1024" height="600" loading="lazy" alt="A Windows PC driven remotely: text has just been typed in Notepad, and the banner stays at the top with its Couper button"><figcaption>A real Windows PC, driven from another machine over the internet. The banner stays on top, with its “Couper” (cut off) button.</figcaption></figure>
+</section>
+
+
+<section class="scene duo inverse" id="memoire" data-scene="frise" style="--h:380">
+  <div class="plateau">
+    <div class="texte">
+      <h2>Nothing is lost, anything can be undone</h2>
+      <ol class="pas">
+        <li data-des="0" class="on"><h3>The timeline</h3><p>Every move leaves a small sign under the screen. Click one to see the screen at that moment.</p></li>
+        <li data-des=".33"><h3>Restore points</h3><p>Before each mission, and before the AI writes anything, Tessera keeps a copy of the files. “Revenir ici” puts them back. That can be undone too.</p></li>
+        <li data-des=".62"><h3>Reflexes</h3><p>A task that worked can be replayed in one click, with no AI and at no cost. It finds its buttons even if the window has moved.</p></li>
+        <li data-des=".84"><h3>Shared memory</h3><p>What one AI notes about your machine, the others find too. Read and correct these notes whenever you like.</p></li>
+      </ol>
+    </div>
+    <div class="ancre"><noscript><img class="repli" src="../media/repli-frise.webp" alt="" style="object-fit:contain"></noscript></div>
+  </div>
+</section>
+
+
+<section class="scene" id="semaine" data-scene="semaine" style="--h:230">
+  <div class="plateau">
+    <div class="haut"><h2>It remembers for you</h2><p class="grand">Pick days and a time. As long as your PC is on and Tessera is running, the mission starts by itself and the result waits in the history.</p></div>
+    <div class="ancre">
+      <noscript><img class="repli" src="../media/repli-semaine.webp" alt=""></noscript>
+      <ul class="jours" aria-hidden="true"><li>Mon</li><li>Tue</li><li>Wed</li><li>Thu</li><li>Fri</li><li>Sat</li><li>Sun</li></ul>
+      <ul class="heures" aria-hidden="true"><li>0 h</li><li>6 h</li><li>12 h</li><li>18 h</li></ul>
+    </div>
+    <p class="note" style="padding-top:14px">Example: a price check every weekday at 8:00, a report on Wednesday at 14:00, a summary on Sunday at 20:00.</p>
+  </div>
+</section>
+
+<section class="dense" id="aussi">
+  <div class="chapo"><h2>3D runs, and everything stops</h2><p class="grand">A full machine when you need it, nothing left when you don’t.</p></div>
+  <div class="colonnes">
+    <div><h3>Games and 3D engines</h3><ul class="puces oui">
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM16 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM8 12h3v3h-3zM4 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3z"/></svg><span><b>WebGL, WebGPU, OpenGL, Vulkan.</b> 3D pages and games run inside the machine.</span></li>
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM4 16h3v3h-3zM16 16h3v3h-3z"/></svg><span><b>Game mode.</b> The mouse is captured and keys are held, like in a real game.</span></li>
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM16 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM4 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM12 4h3v3h-3zM8 8h3v3h-3zM8 16h3v3h-3z"/></svg><span><b>Without a graphics card, the processor does the work.</b> Fine for trying a project, too slow for a big game.</span></li>
+    </ul></div>
+    <div><h3>When you close the window</h3><ul class="puces oui">
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM16 8h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M16 4h3v3h-3zM12 8h3v3h-3zM0 12h3v3h-3zM8 12h3v3h-3zM4 16h3v3h-3z"/></svg><span><b>Stop everything.</b> The machine, the models and sharing all shut down. Nothing keeps running.</span></li>
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM16 8h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M16 4h3v3h-3zM12 8h3v3h-3zM0 12h3v3h-3zM8 12h3v3h-3zM4 16h3v3h-3z"/></svg><span><b>Put it to sleep.</b> No more computing, memory stays in use, and you pick up where you left off.</span></li>
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM16 8h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M16 4h3v3h-3zM12 8h3v3h-3zM0 12h3v3h-3zM8 12h3v3h-3zM4 16h3v3h-3z"/></svg><span><b>Keep it running.</b> Your missions go on, the icon stays near the clock.</span></li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="dense" id="vitesse">
+  <div class="chapo"><h2>You see the screen, not the wait</h2><p class="grand">When a page scrolls, Tessera sends next to nothing. Here, one square is one kilobyte, for a single frame of the screen.</p></div>
+  <div class="mesure">
+    <figure><figcaption><b>8.1 KB</b>Tessera</figcaption><div style="--c:var(--ia)"><div class="carres long" aria-hidden="true"><i style="--l:1;--n:8"></i></div></div></figure>
+    <figure><figcaption><b>122.6 KB</b>The same frame as JPEG</figcaption><div style="--c:var(--ssd)"><div class="carres long" aria-hidden="true"><i style="--l:1;--n:64"></i><i style="--l:1;--n:59"></i></div></div></figure>
+    <figure><figcaption><b>442 KB</b>The same as PNG</figcaption><div style="--c:var(--trait-fort)"><div class="carres long" aria-hidden="true"><i style="--l:6;--n:64"></i><i style="--l:1;--n:58"></i></div></div></figure>
+  </div>
+  <div class="colonnes" style="margin-top:clamp(70px,11vh,130px)">
+    <div><h3>And the AI doesn’t wait either</h3><p style="margin-top:12px;color:var(--pierre-2)">After each move, Tessera hands control back as soon as the screen settles. The rest of the time the model is thinking, and that is by far the longest part.</p><p class="note" style="margin-top:22px">Measured on 26 December 2026, 1280 × 800 screen, on a 2-core server with 7 GB of RAM and no graphics card. Medians. The model’s thinking time is not included.</p></div>
+    <table class="tableau"><tbody>
+      <tr><th scope="row">Look at the whole screen</th><td>16 ms</td></tr>
+      <tr><th scope="row">Run a command</th><td>6 ms</td></tr>
+      <tr><th scope="row">Read a web page</th><td>67 ms</td></tr>
+      <tr><th scope="row">Type a line and see the settled screen</th><td>224 ms</td></tr>
+      <tr><th scope="row">Chain four moves</th><td>510 ms</td></tr>
+    </tbody></table>
+  </div>
+</section>
+
+<section class="dense" id="securite" style="padding-top:0">
+  <div class="chapo"><h2>What protects you, and what is up to you</h2><p class="grand">An AI can be fooled by a web page. Tessera starts from there: it limits what the AI can reach.</p></div>
+  <div class="colonnes">
+    <div><h3>Out of the AI’s reach</h3><ul class="puces oui">
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM16 8h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M16 4h3v3h-3zM12 8h3v3h-3zM0 12h3v3h-3zM8 12h3v3h-3zM4 16h3v3h-3z"/></svg><span><b>Your PC and your files.</b> The machine is separate. It only sees what you drop into it.</span></li>
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM16 8h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M16 4h3v3h-3zM12 8h3v3h-3zM0 12h3v3h-3zM8 12h3v3h-3zM4 16h3v3h-3z"/></svg><span><b>Your network.</b> It sees neither your router nor your other devices. You can also cut its internet access.</span></li>
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM16 8h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M16 4h3v3h-3zM12 8h3v3h-3zM0 12h3v3h-3zM8 12h3v3h-3zM4 16h3v3h-3z"/></svg><span><b>Your keys.</b> A connected AI only gets the tools, never your settings or keys.</span></li>
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM16 8h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M16 4h3v3h-3zM12 8h3v3h-3zM0 12h3v3h-3zM8 12h3v3h-3zM4 16h3v3h-3z"/></svg><span><b>Your work files.</b> A restore point is set before the AI writes to them.</span></li>
+    </ul></div>
+    <div><h3>Know this before you start</h3><ul class="puces non">
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM16 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM4 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM12 4h3v3h-3zM8 8h3v3h-3zM8 16h3v3h-3z"/></svg><span><b>Inside the machine, you share the screen and keyboard.</b> Don’t type important passwords while an AI is working, and don’t leave sensitive accounts signed in.</span></li>
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM16 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM4 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM12 4h3v3h-3zM8 8h3v3h-3zM8 16h3v3h-3z"/></svg><span><b>In remote mode there is no isolated machine.</b> You are opening your real PC. Only give your codes to someone you know, never to a stranger who calls you.</span></li>
+      
+      <li><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM16 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM4 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM12 4h3v3h-3zM8 8h3v3h-3zM8 16h3v3h-3z"/></svg><span><b>Tessera is brand new.</b> The app and remote control have been tested on real Windows machines, but not yet on many different PCs and graphics cards. Trouble? Report it on <a data-gh="/issues" href="https://github.com/Wantre/wantre.github.io/issues">GitHub</a>.</span></li>
+    </ul></div>
+  </div>
+</section>
+
+
+<section class="scene duo" id="maj" data-scene="jauge" style="--h:260">
+  <div class="plateau">
+    <div class="texte">
+      <h2>Up to date in one click</h2>
+      <div class="compteur" aria-hidden="true" data-mots='["A new version is here.","Downloading","Checking the file","Done. Tessera restarts."]'>100%</div><p class="dit" aria-hidden="true">Done. Tessera restarts.</p>
+      <p>Tessera tells you when a version comes out. You accept, it downloads it, checks that it is intact, installs and restarts. Your projects, settings and models stay where they are.</p>
+      <p style="margin-top:20px"><a href="../en/nouveautes/">See what’s new</a></p>
+    </div>
+    <div class="ancre"><noscript><img class="repli" src="../media/repli-jauge.webp" alt="" style="object-fit:contain"></noscript></div>
+  </div>
+</section>
+
+<section class="dense" id="installer">
+  <div class="chapo"><h2>Ready in three steps</h2><p class="grand">64-bit Windows 10 or 11, and about 6 GB free. Remote control works even without Docker.</p></div>
+  <ol class="etapes trois">
+    <li><h3>Download and run</h3><p>A single file, <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Tessera.exe</a>. It isn’t signed, so Windows may show a warning: “More info”, then “Run anyway”.</p></li>
+    <li><h3>Let it set itself up</h3><p>Tessera checks your PC. If Docker is missing, it downloads it from the official site and installs it with you, then prepares the machine in a few minutes.</p></li>
+    <li><h3>Connect your AI</h3><p>The Connexions panel gives you the text to copy for Claude, ChatGPT, Gemini, Cursor or Grok.</p></li>
+  </ol>
+  <figure class="fenetre"><img src="../media/installation.webp" width="984" height="676" loading="lazy" alt="The Tessera window on Windows: “Il manque Docker”, with the button that installs it"><figcaption>First launch, on a Windows PC without Docker.</figcaption></figure>
+</section>
+
+<section class="dense" id="guide" style="padding-top:0">
+  <div class="apercu">
+    <div><h2>The guide answers before you ask</h2><p class="grand" style="margin:24px 0 30px">From first launch to fine tuning, with gestures, shortcuts and what to do when something gets stuck.</p><a class="btn plein" href="../en/guide/">Open the guide</a></div>
+    <ul class="sommaire">
+      <li><a href="../en/guide/#piloter"><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 4h3v3h-3zM16 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM8 12h3v3h-3zM4 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3z"/></svg><span><b>Driving and taking over</b><small>Pause, approvals, timeline, shortcuts</small></span></a></li>
+      <li><a href="../en/guide/#brancher"><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM16 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM0 16h3v3h-3zM4 16h3v3h-3zM8 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM4 0h3v3h-3zM0 4h3v3h-3zM12 4h3v3h-3zM8 8h3v3h-3zM4 12h3v3h-3zM16 12h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/></svg><span><b>Connecting each AI</b><small>Claude, ChatGPT, Gemini, Cursor, Grok, your code</small></span></a></li>
+      <li><a href="../en/guide/#locaux"><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM8 0h3v3h-3zM16 0h3v3h-3zM0 8h3v3h-3zM16 8h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M4 0h3v3h-3zM12 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3zM12 16h3v3h-3z"/></svg><span><b>Which model for your PC</b><small>A table, from 8 to 64 GB of RAM</small></span></a></li>
+      <li><a href="../en/guide/#distance"><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM16 12h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM4 16h3v3h-3zM16 16h3v3h-3z"/></svg><span><b>Controlling a remote PC</b><small>Codes, permissions, cutting off</small></span></a></li>
+      <li><a href="../en/guide/#retour"><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM16 0h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM0 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M4 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM0 4h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM0 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3z"/></svg><span><b>Undoing and replaying</b><small>Restore points and reflexes</small></span></a></li>
+      <li style="border-bottom:1px solid var(--trait)"><a href="../en/guide/#depannage"><svg class="glyphe" viewBox="0 0 19 19" width="19" height="19" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M0 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 8h3v3h-3zM4 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 16h3v3h-3zM4 16h3v3h-3zM8 16h3v3h-3zM16 16h3v3h-3z"/><path opacity="1.00" d="M4 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM12 16h3v3h-3z"/></svg><span><b>When something is stuck</b><small>Common problems and their fix</small></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="dense" id="questions" style="padding-top:0">
+  <div class="colonnes large">
+    <h2>You may be wondering</h2>
+    <div>
+      <details><summary>Is it really free?</summary><p>Yes. Tessera costs nothing. If you connect an online service with your key, that service bills you at its own rates. A model on your PC only costs electricity.</p></details>
+      <details><summary>Do I need a good graphics card?</summary><p>Not for Tessera itself, nor with an online AI. For a local model it helps a lot: the <a href="#modeles">simulator</a> tells you what to expect.</p></details>
+      <details><summary>Where does my data go?</summary><p>With a local model, screen images stay with you. With an online AI, what it looks at goes to its provider, just like when you send it a screenshot.</p></details>
+      <details><summary>Can the AI break my PC?</summary><p>From the isolated machine, it has no access to it. At worst you go back to a restore point or recreate the machine. Remote mode is different: it acts on the real PC, with the permissions you give it.</p></details>
+      <details><summary>What about Mac or Linux?</summary><p>Tessera is only offered for Windows for now.</p></details>
+      <details><summary>Is the app in English?</summary><p>Not yet: the interface is in French for now. The AI understands you in any language it speaks, and the guide gives the French name of each button.</p></details>
+      <details><summary>Can I redistribute it?</summary><p>No. Tessera is free of charge but proprietary: use it freely, but don’t copy, resell or modify it. It’s all in the <a href="../en/licence/">licence</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="fin" data-scene="sol" style="--h:130">
+  <div class="plateau">
+    <div class="ancre"></div>
+    <div class="texte"><h2 style="font-size:clamp(44px,7vw,116px)">Watch it work</h2><p class="grand">One file to download, one AI to connect.</p><div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Download for Windows</a><a class="btn" data-gh href="https://github.com/Wantre/wantre.github.io/tree/main/tessera#readme">See on GitHub</a></div></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>Free of charge, proprietary. © 2026 Wantre</span>
+  <nav aria-label="Footer"><a href="../en/guide/">Guide</a><a href="../en/nouveautes/">What’s new</a><a href="../en/licence/">Licence</a><a data-gh href="https://github.com/Wantre/wantre.github.io/tree/main/tessera#readme">GitHub</a><a href="../" hreflang="fr" lang="fr">Français</a></nav>
+</footer>
+</body>
+</html>

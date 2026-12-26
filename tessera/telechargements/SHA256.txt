@@ -1,0 +1,3 @@
+95618873f4c656687b683e635041e2dde1da69fae5f37a17ca2a12edae3b3400  Tessera.exe
+fed71bf98712daffa12d4867a352d4dcbdc2a5b77df02620e80120ea5cd633b9  tessera-distance.exe
+f6a145a3216f229f221bc882f8b121684cbe0f86fd5a7ddf4b4d08529ab66fbb  tessera-distance-linux

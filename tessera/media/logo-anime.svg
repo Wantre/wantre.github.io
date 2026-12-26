@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><title>Tessera</title><style>
+.t{animation:a .62s cubic-bezier(.2,.9,.25,1) var(--d) both}
+.trou{fill:#262422;animation:v .3s .95s both}
+.main{animation:m .55s cubic-bezier(.5,0,.2,1) .95s both}
+.corps{animation:v .25s both}
+@keyframes a{from{opacity:0;transform:translate(var(--x),var(--y))}}
+@keyframes v{from{opacity:0}}
+@keyframes m{0%{transform:translateY(-37px);fill:#ebe8e1}35%{transform:translateY(-37px);fill:#ffb86b}100%{transform:none;fill:#ffb86b}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect class="corps" width="256" height="256" rx="58"/><rect class="trou" x="187" y="39" width="30" height="30" rx="6"/><rect class="t" style="--x:-70px;--y:-40px;--d:0ms" x="39" y="39" width="30" height="30" rx="6" fill="#ebe8e1"/><rect class="t" style="--x:-20px;--y:-90px;--d:45ms" x="76" y="39" width="30" height="30" rx="6" fill="#ebe8e1"/><rect class="t" style="--x:30px;--y:-80px;--d:90ms" x="113" y="39" width="30" height="30" rx="6" fill="#ebe8e1"/><rect class="t" style="--x:80px;--y:-50px;--d:135ms" x="150" y="39" width="30" height="30" rx="6" fill="#ebe8e1"/><rect class="t" style="--x:-90px;--y:20px;--d:180ms" x="113" y="76" width="30" height="30" rx="6" fill="#ebe8e1"/><rect class="t" style="--x:90px;--y:30px;--d:225ms" x="113" y="113" width="30" height="30" rx="6" fill="#ebe8e1"/><rect class="t" style="--x:-60px;--y:80px;--d:270ms" x="113" y="150" width="30" height="30" rx="6" fill="#ebe8e1"/><rect class="t" style="--x:40px;--y:90px;--d:315ms" x="113" y="187" width="30" height="30" rx="6" fill="#ebe8e1"/><rect class="main" x="187" y="76" width="30" height="30" rx="6" fill="#ffb86b"/></svg>

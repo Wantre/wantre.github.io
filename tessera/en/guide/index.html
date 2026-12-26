@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" class="sans-js" data-racine="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessera guide</title>
+<meta name="description" content="Install Tessera, drive the machine, connect each AI, pick a local model, control a remote PC, undo, troubleshoot.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://wantre.github.io/tessera/en/guide/">
+<link rel="alternate" hreflang="fr" href="https://wantre.github.io/tessera/guide/">
+<link rel="alternate" hreflang="en" href="https://wantre.github.io/tessera/en/guide/">
+<link rel="alternate" hreflang="x-default" href="https://wantre.github.io/tessera/en/guide/">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tessera">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Tessera guide">
+<meta property="og:description" content="Install Tessera, drive the machine, connect each AI, pick a local model, control a remote PC, undo, troubleshoot.">
+<meta property="og:url" content="https://wantre.github.io/tessera/en/guide/">
+<meta property="og:image" content="https://wantre.github.io/tessera/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tessera: a marble sphere made of small squares">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../../fonts/texte.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/site.css">
+<script>document.documentElement.classList.remove('sans-js')</script>
+<script type="module" src="../../js/site.js"></script>
+
+</head>
+<body>
+<a class="saut" href="#contenu">Skip to content</a>
+<header id="tete">
+  <a class="marque" href="../../en/" aria-label="Tessera, home"><svg width="25" height="25" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 178"><rect x="0" y="0" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="37" y="0" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="74" y="0" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="111" y="0" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="74" y="37" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="74" y="74" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="74" y="111" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="74" y="148" width="30" height="30" rx="6" fill="#ebe8e1"/><rect x="148" y="37" width="30" height="30" rx="6" fill="#ffb86b"/></svg>Tessera</a>
+  <nav aria-label="Main">
+    <a class="large" href="../../en/#distance">Remote</a>
+    <a class="large" href="../../en/#modeles">Local models</a>
+    <a class="large" href="../../en/#securite">Security</a>
+    <a href="../../en/guide/" aria-current="page">Guide</a>
+    <a href="../../en/nouveautes/">What’s new</a>
+    <a href="../../guide/" hreflang="fr" lang="fr">Français</a>
+  </nav>
+  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Download</a>
+  <button id="menu" aria-label="Menu" aria-expanded="false"><svg class="glyphe" viewBox="0 0 19 19" width="22" height="22" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM4 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/></svg></button>
+</header>
+<main id="contenu" class="lecture">
+<nav class="toc" aria-label="Contents">
+  <a href="#demarrer">Getting started</a>
+  <a href="#piloter">Driving and taking over</a>
+  <a href="#missions">Giving a mission</a>
+  <a href="#brancher">Connecting an AI</a>
+  <a href="#locaux">Models on your PC</a>
+  <a href="#distance">Controlling a remote PC</a>
+  <a href="#planifier">Scheduled missions</a>
+  <a href="#retour">Going back</a>
+  <a href="#reflexes">Reflexes</a>
+  <a href="#memoire">Shared memory</a>
+  <a href="#securite">Staying safe</a>
+  <a href="#majs">Updates</a>
+  <a href="#depannage">When something is stuck</a>
+  <a href="#raccourcis">Shortcuts</a>
+  <a href="#questions">Questions</a>
+</nav>
+<article class="prose">
+<h1>The Tessera guide</h1>
+<p class="grand">Everything you need, in the order you’ll need it. Or jump straight to the part you care about.</p>
+<p class="note" style="margin-top:18px">The app itself is in French for now. This guide gives the French name of each button in quotes.</p>
+
+<h2 id="demarrer">Getting started</h2>
+<p>You need 64-bit Windows 10 or 11 and about 6 GB free. Everything starts from a single file.</p>
+<div class="tab"><table><thead><tr><th>You want</th><th>You need</th></tr></thead><tbody>
+<tr><td>An isolated machine for your AI</td><td>Tessera, and Docker, which it installs with you</td></tr>
+<tr><td>Control another PC, or get help</td><td>Tessera on both computers, nothing else</td></tr>
+</tbody></table></div>
+<ol>
+<li><a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Download Tessera.exe</a> and keep it wherever you like.</li>
+<li>Double-click it. The file isn’t signed, so Windows may show a warning: “More info”, then “Run anyway”.</li>
+<li>Tessera checks your PC. If Docker is missing, read its terms, tick the box and click “Installer Docker”: it comes from the official site. Windows asks for your approval, and sometimes for a restart.</li>
+<li>The machine takes a few minutes to get ready, depending on your connection. Later starts take a few seconds.</li>
+</ol>
+<figure><img src="../../media/installation.webp" width="984" height="676" loading="lazy" alt="The “Il manque Docker” window, with the terms checkbox and the install button"></figure>
+<h3 id="arreter">Closing, sleeping, stopping everything</h3>
+<p>The first time you close it, Tessera asks what to do with what is running, then remembers. The power button at the top of the window lets you choose differently.</p>
+<ul>
+<li><strong>“Tout arrêter”</strong>: the machine, the models and sharing shut down. Nothing uses your PC any more.</li>
+<li><strong>“Mettre en veille”</strong>: no more computing, but memory stays in use. You pick up where you left off.</li>
+<li><strong>“Laisser tourner”</strong>: your AIs and missions go on, the icon stays near the clock.</li>
+</ul>
+
+<h2 id="piloter">Driving and taking over</h2>
+<figure><img src="../../media/app-frise.webp" width="1600" height="960" loading="lazy" alt="The Tessera window: panels on the left, the machine’s screen in the middle, the timeline below, the mission on the right"><figcaption>In the middle, the machine’s screen. Below, the timeline of actions. On the right, the current mission. On the left, the panels.</figcaption></figure>
+<p>The colour of the frame tells you who is driving: <strong>blue</strong> is an AI; <strong>amber</strong> is you, or something is waiting for your answer.</p>
+<div class="tab"><table><thead><tr><th>You want to</th><th>Do this</th></tr></thead><tbody>
+<tr><td>Take over</td><td>Click inside the screen. The AI waits, and picks up a few seconds after your last move.</td></tr>
+<tr><td>Stop everything at once</td><td>The “Pause” button. Commands started by the AIs are frozen too.</td></tr>
+<tr><td>See what happened</td><td>Click a sign on the timeline. The arrow keys move from one to the next.</td></tr>
+<tr><td>Send a file</td><td>Drop it on the screen.</td></tr>
+<tr><td>Change how long the AI waits</td><td>“Réglages”, then “Partage des commandes”.</td></tr>
+</tbody></table></div>
+<h3 id="jeu">Games and 3D</h3>
+<p>WebGL, WebGPU, OpenGL and Vulkan work inside the machine. Game mode captures the mouse and holds keys down; Esc leaves it (hold it for two seconds in full screen). Without a shared graphics card the processor draws the 3D: fine for trying a project, too slow for a big game.</p>
+<h3>What the AIs are allowed to do</h3>
+<p>In “Réglages”, pick how free they are.</p>
+<ul>
+<li><strong>“Libre”</strong>: they act without asking.</li>
+<li><strong>“Accompagné”</strong>: they ask before publishing, sending data, installing software or connecting elsewhere.</li>
+<li><strong>“Strict”</strong>: they also ask before writing anything and before taking the screen.</li>
+</ul>
+<p>When a request comes in, you can allow it, always allow it, or refuse and say why: the AI reads your answer.</p>
+
+<h2 id="missions">Giving a mission</h2>
+<p>Connect a model in the “Modèles” panel, then write your request at the bottom right. The microphone lets you dictate it in Chrome or Edge.</p>
+<ul>
+<li>Describe the result you expect rather than the steps: “Compare these three insurances in a table and save it in Projets.”</li>
+<li>You can refine your request while it works.</li>
+<li>A backup model (“renfort”) steps in only if the main one goes round in circles.</li>
+<li>At the end, a second look checks the result. Turn it off in “Réglages” to spend less.</li>
+<li>Each mission stops by itself after a number of rounds and tokens that you set.</li>
+</ul>
+
+<h2 id="brancher">Connecting an AI</h2>
+<p>Open the <strong>“Connexions”</strong> panel, pick your tool and click “Copier”: the text already contains your access key. The examples below show where to paste it.</p>
+<figure><img src="../../media/app-connexions.webp" width="1600" height="960" loading="lazy" alt="The Connexions panel, with one tab per AI and the configuration to copy"></figure>
+<h3>Claude Code</h3>
+<p>In a terminal on your PC:</p>
+<pre tabindex="0"><code>claude mcp add --transport http tessera http://127.0.0.1:7777/mcp --header "Authorization: Bearer YOUR_KEY"</code></pre>
+<h3>Claude, desktop app</h3>
+<p>Settings, Developer, Edit config. Paste, save, then restart Claude.</p>
+<pre tabindex="0"><code>{ "mcpServers": { "tessera": { "command": "docker", "args": ["exec", "-i", "tessera", "tessera", "mcp-stdio"] } } }</code></pre>
+<h3>ChatGPT and Codex</h3>
+<p>In <code>~/.codex/config.toml</code>. ChatGPT in a browser cannot reach your PC: use the desktop app.</p>
+<pre tabindex="0"><code>[mcp_servers.tessera]
+url = "http://127.0.0.1:7777/mcp"
+http_headers = { "Authorization" = "Bearer YOUR_KEY" }
+tool_timeout_sec = 120</code></pre>
+<h3>Gemini CLI</h3>
+<p>In <code>~/.gemini/settings.json</code></p>
+<pre tabindex="0"><code>{ "mcpServers": { "tessera": {
+  "httpUrl": "http://127.0.0.1:7777/mcp",
+  "headers": { "Authorization": "Bearer YOUR_KEY" },
+  "timeout": 120000
+} } }</code></pre>
+<h3>Cursor, LM Studio</h3>
+<p>Cursor reads <code>~/.cursor/mcp.json</code>. In LM Studio: Program tab, Install, Edit mcp.json.</p>
+<pre tabindex="0"><code>{ "mcpServers": { "tessera": {
+  "url": "http://127.0.0.1:7777/mcp",
+  "headers": { "Authorization": "Bearer YOUR_KEY" }
+} } }</code></pre>
+<h3>Grok</h3>
+<p>In <code>~/.grok/config.toml</code></p>
+<pre tabindex="0"><code>[mcp_servers.tessera]
+url = "http://127.0.0.1:7777/mcp"
+headers = { "Authorization" = "Bearer YOUR_KEY" }</code></pre>
+<h3>Your own code</h3>
+<p>One request per tool, and the full list at <code>/api/outils?format=openai</code>.</p>
+<div class="tab"><table><tbody>
+<tr><td><code>look</code>, <code>act</code></td><td>See the screen; make moves</td></tr>
+<tr><td><code>browser</code></td><td>Browse without needing the picture</td></tr>
+<tr><td><code>shell</code>, <code>install</code></td><td>Run a command; install a package, with your approval</td></tr>
+<tr><td><code>read_file</code>, <code>write_file</code>, <code>edit_file</code>, <code>list_files</code></td><td>Work on files</td></tr>
+<tr><td><code>ask_human</code></td><td>Ask you a question</td></tr>
+<tr><td><code>restore_point</code>, <code>reflex</code>, <code>memory</code></td><td>Undo, replay, take notes</td></tr>
+</tbody></table></div>
+<h3>An online AI, with your key</h3>
+<p>“Modèles” panel, “Brancher un modèle”. Pick the provider, paste your key, test it. The key stays on your PC and the interface never shows it again.</p>
+
+<h2 id="locaux">Models on your PC</h2>
+<p>A local model costs nothing to use and keeps everything with you. Tessera spreads it across graphics card, RAM and SSD, so you can run ones bigger than your card.</p>
+<ol>
+<li>“Modèles” panel, “Installer le moteur”.</li>
+<li>“À télécharger”: each model says whether it suits your PC. Downloads range from 2 to 37 GB.</li>
+<li>“Accorder à mon PC” tries several splits and keeps the fastest. Leave your PC alone meanwhile.</li>
+<li>“Lancer”, then pick it as your main model.</li>
+</ol>
+<figure><img src="../../media/app-modeles.webp" width="1600" height="1000" loading="lazy" alt="The Modèles panel, listing models and their verdict for this PC"><figcaption>Screenshot taken with a simulated graphics card.</figcaption></figure>
+<h3>Which one to pick</h3>
+<p>The suggested model for your card’s memory and your RAM. The <a href="../../en/#modeles">simulator</a> gives details and estimated speed.</p>
+<div class="tab"><table><thead><tr><th>RAM</th><th>No card</th><th>8 GB card</th><th>12 GB card</th></tr></thead><tbody>
+<tr><td>8 GB</td><td>Use an online AI</td><td>Qwen3.5 9B</td><td>Qwen3.5 9B</td></tr>
+<tr><td>16 GB</td><td>Qwen3.5 4B</td><td>Qwen3.6 35B, 3 bits</td><td>Qwen4 35B, 3 bits</td></tr>
+<tr><td>24 GB</td><td>Qwen3.6 35B, 3 bits</td><td>Qwen4 35B, 4 bits</td><td>Qwen4 35B, 4 bits</td></tr>
+<tr><td>32 GB and up</td><td>Qwen4 35B, 3 bits</td><td>Qwen4 35B, 4 bits</td><td>Qwen4 35B, 4 bits</td></tr>
+</tbody></table></div>
+<p>Fewer bits mean a smaller but less accurate model. Docker sometimes reserves half your RAM: in Docker Desktop, Settings, Resources, cap it at 4 GB to leave some for the model.</p>
+
+
+<h2 id="distance">Controlling a remote PC</h2>
+<p>You need Tessera on both computers. Docker is not required.</p>
+<ol>
+<li>On the PC to control, open <strong>“À distance”</strong>, then the sharing window, and turn on “Partager ce PC”. An ID and a password appear.</li>
+<li>Choose what you allow, and how long the password lasts: once, one hour, 24 hours or no limit. You can reset it at any time.</li>
+<li>Click <strong>“Partager”</strong>. One option copies a simple message for a person, the other copies instructions an AI follows by itself to connect.</li>
+<li>The other person opens the same panel and types both codes. You accept the request on screen.</li>
+</ol>
+<p>A banner stays visible on the shared PC for the whole session. Whoever shares can cut the link at any time, in one click.</p>
+<div class="avis"><p><strong>No honest person calls you to ask for these codes.</strong> Not your bank, not Microsoft, not your phone company. If a stranger asks for them, hang up. In remote mode there is no isolated machine: it’s your real PC.</p></div>
+
+
+<h2 id="planifier">Scheduled missions</h2>
+<p>Write the mission, pick the days and the time. It starts by itself as long as your PC is on and Tessera is running, and the result waits in the history.</p>
+<ul>
+<li>Try the mission by hand first: once it has worked in front of you, schedule it.</li>
+<li>In “Accompagné” mode, a mission that needs your approval will wait for you.</li>
+</ul>
+
+<h2 id="retour">Going back</h2>
+<figure><img src="../../media/app-memoire.webp" width="1600" height="960" loading="lazy" alt="The Mémoire panel, listing restore points"></figure>
+<p>Tessera keeps a copy of the machine’s files before each mission and before the AIs write. In “Mémoire”, “Points de retour”:</p>
+<ul>
+<li><strong>“Voir”</strong> shows what has changed since.</li>
+<li><strong>“Revenir ici”</strong> puts the files back. You can undo that too.</li>
+<li><strong>“Créer un point”</strong> keeps the current state, before a risky step for instance.</li>
+</ul>
+<p>This only concerns files on the isolated machine. It doesn’t close open programs, and it can’t undo what was already sent over the internet or done on a remote PC.</p>
+
+<h2 id="reflexes">Reflexes</h2>
+<p>A reflex replays a task that worked, without any AI. Click the action on the timeline, then “En faire un réflexe”. Give it a name: it shows up in “Mémoire”, “Réflexes”, and in the command list.</p>
+<p>It looks for its buttons on screen, so a moved window is fine. If the application looks different and it can’t find them, it stops instead of clicking at random.</p>
+
+<h2 id="memoire">Shared memory</h2>
+<p>“Mémoire”, “Notes”: whatever is written here is read by every AI you connect. Put what you would otherwise repeat: your preferences, where projects go, the names of your folders. The AIs add notes too. Never write passwords or keys there.</p>
+
+<h2 id="securite">Staying safe</h2>
+<p>A web page can hide orders meant for your AI, and no AI is sure to resist them. Here is how to limit the damage.</p>
+<ul>
+<li><strong>No important accounts inside the machine.</strong> No bank, no main mailbox. Create a separate account if the AI needs one.</li>
+<li><strong>No sensitive passwords while an AI is working.</strong> Inside the machine, it shares your screen and keyboard.</li>
+<li><strong>Cut internet access</strong> when the task doesn’t need it: “Réglages”, “Isolement”.</li>
+<li><strong>Read before you allow.</strong> A request that has nothing to do with your mission is a bad sign: refuse.</li>
+<li><strong>Clear the timeline</strong> if you displayed something private: it keeps pictures of the screen.</li>
+<li><strong>Change the access key</strong> if you showed it to someone: “Connexions”, “Changer le jeton”.</li>
+</ul>
+
+
+<h2 id="majs">Updates</h2>
+<p>When a version comes out, Tessera lets you know. Accept, and it downloads it, checks that it is intact, installs and restarts. Your projects, settings and models stay where they are. Wait for a mission to finish before accepting. Changes are listed in <a href="../../en/nouveautes/">what’s new</a>.</p>
+
+<h2 id="depannage">When something is stuck</h2>
+<div class="tab"><table><thead><tr><th>What you see</th><th>What to do</th></tr></thead><tbody>
+<tr><td>“Windows protected your PC”</td><td>“More info”, then “Run anyway”. Check that the file really comes from this site.</td></tr>
+<tr><td>Docker is not found</td><td>Let Tessera install or start it. If it was just installed, restart your PC, then open Tessera again.</td></tr>
+<tr><td>The first setup takes a long time</td><td>That’s expected: the machine downloads its desktop and browser. Later starts take a few seconds.</td></tr>
+<tr><td>My AI doesn’t see Tessera</td><td>Restart the AI’s app after pasting the configuration, and keep Tessera open. If you changed the key, copy the configuration again.</td></tr>
+<tr><td>The AI has stopped moving</td><td>Look at the top: Tessera may be paused, or the AI is waiting for your answer.</td></tr>
+<tr><td>The local model is very slow</td><td>Close games and heavy software, cap Docker’s RAM, run “Accorder à mon PC”, or pick a smaller model.</td></tr>
+<tr><td>The remote link is slow</td><td>It is probably going through a relay because no direct path was found. Another network, or a shared VPN, often fixes it.</td></tr>
+<tr><td>The remote link fails</td><td>Check that sharing is on at the other PC and that the password hasn’t changed. Also check that both have the same version.</td></tr>
+</tbody></table></div>
+<p>Still stuck? Describe what you see on <a data-gh="/issues" href="https://github.com/Wantre/wantre.github.io/issues">GitHub</a>, without pasting any key or password.</p>
+
+<h2 id="raccourcis">Shortcuts</h2>
+<div class="tab"><table><tbody>
+<tr><td><kbd>Ctrl</kbd> <kbd>K</kbd></td><td>All commands: open an app, play a reflex, cut internet access…</td></tr>
+<tr><td><kbd>Enter</kbd></td><td>Send the mission</td></tr>
+<tr><td><kbd>Shift</kbd> <kbd>Enter</kbd></td><td>New line</td></tr>
+<tr><td>Left and right arrows</td><td>Move along the timeline</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Leave the timeline and go back to live</td></tr>
+</tbody></table></div>
+
+<h2 id="questions">Questions</h2>
+<h3>Can I connect several AIs at once?</h3>
+<p>Yes. Each has its name and its cursor, and they share the common memory. For a delicate task, one at a time is easier to follow.</p>
+<h3>Where are my files?</h3>
+<p>Inside the machine, in the Projets folder. The “Fichiers” panel lets you open them and get them onto your PC.</p>
+<h3>What about a small screen?</h3>
+<p>The interface adapts to small screens, with the panels at the bottom. It is only reachable from your PC.</p>
+<h3>What does a mission cost with an online AI?</h3>
+<p>It depends on the provider and on how long the task is. Tessera shows the number of tokens at the end of each mission and stops at the limit you set.</p>
+</article>
+</main>
+
+<footer>
+  <span>Free of charge, proprietary. © 2026 Wantre</span>
+  <nav aria-label="Footer"><a href="../../en/guide/">Guide</a><a href="../../en/nouveautes/">What’s new</a><a href="../../en/licence/">Licence</a><a data-gh href="https://github.com/Wantre/wantre.github.io/tree/main/tessera#readme">GitHub</a><a href="../../guide/" hreflang="fr" lang="fr">Français</a></nav>
+</footer>
+</body>
+</html>

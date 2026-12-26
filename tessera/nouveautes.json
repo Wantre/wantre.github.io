@@ -1,0 +1,56 @@
+[
+  {
+    "version": "0.2.0",
+    "date": "2026-12-26",
+    "titre": {
+      "fr": "Une vraie application, et le contrôle à distance",
+      "en": "A real app, and remote control"
+    },
+    "points": {
+      "fr": [
+        "À distance : pilote un autre PC avec un identifiant et un mot de passe, à la main ou avec ton IA. Celui qui partage choisit les droits et coupe quand il veut.",
+        "Partager : un bouton prépare le message pour quelqu’un, ou les instructions pour une IA. Le code dure une fois, une heure, un jour, ou sans limite.",
+        "Une vraie fenêtre Windows, avec son ouverture animée. Plus de terminal ni d’onglet de navigateur.",
+        "Installation guidée : si Docker manque, Tessera l’installe avec toi.",
+        "À la fermeture, tout arrêter, mettre en veille ou laisser tourner : c’est toi qui choisis.",
+        "La 3D marche dans la machine : WebGL, WebGPU, OpenGL et Vulkan, avec un mode jeu.",
+        "Missions planifiées, et un panneau Activité qui montre qui a travaillé et combien de jetons ont servi.",
+        "Mises à jour en un clic, vérifiées avant d’être installées.",
+        "Nouveau logo : un T dont une tesselle s’est détachée, celle que tu prends en main."
+      ],
+      "en": [
+        "Remote: drive another PC with an ID and a password, by hand or with your AI. Whoever shares picks the permissions and can cut the link at any time.",
+        "Share: one button prepares the message for a person, or the instructions for an AI. The code lasts one use, one hour, one day, or until you reset it.",
+        "A real Windows window with an animated opening. No more terminal or browser tab.",
+        "Guided setup: if Docker is missing, Tessera installs it with you.",
+        "When you close it: stop everything, sleep, or keep running. Your choice.",
+        "3D works inside the machine: WebGL, WebGPU, OpenGL and Vulkan, with a game mode.",
+        "Scheduled missions, and an Activity panel showing who worked and how many tokens were used.",
+        "One-click updates, checked before they are installed.",
+        "New logo: a T with one tile broken loose, the one you take in hand."
+      ]
+    }
+  },
+  {
+    "version": "0.1.0",
+    "date": "2026-12-26",
+    "titre": {
+      "fr": "Première version",
+      "en": "First version"
+    },
+    "points": {
+      "fr": [
+        "Une machine isolée que Claude, ChatGPT, Gemini, Cursor, Grok ou ton propre code peut piloter en direct.",
+        "Reprise en main immédiate : touche l’écran, l’IA attend.",
+        "Modèles locaux répartis entre carte graphique, RAM et SSD, avec réglage automatique pour ton PC.",
+        "Frise des actions, points de retour, réflexes rejouables sans IA et mémoire commune."
+      ],
+      "en": [
+        "An isolated machine that Claude, ChatGPT, Gemini, Cursor, Grok or your own code can drive live.",
+        "Take over instantly: touch the screen and the AI waits.",
+        "Local models spread across graphics card, RAM and SSD, tuned automatically for your PC.",
+        "Timeline of actions, restore points, reflexes that replay without AI, and shared memory."
+      ]
+    }
+  }
+]

@@ -1,0 +1,54 @@
+Tessera - Software License Agreement
+
+Copyright (c) 2026 Wantre (https://github.com/Wantre). All rights reserved.
+
+This software, including its source code, interface, icons, brand assets, documentation and
+build scripts (the "Software"), is proprietary. It is not open source and is not licensed under
+any open source license. No right is granted except those stated below.
+
+1. Grant
+   The copyright holder grants you a personal, non-exclusive, non-transferable, revocable
+   licence to install and run the compiled Software on computers that you own or control, for
+   your own use or for the internal use of your organisation.
+
+2. Restrictions
+   Unless the copyright holder gives you written permission, you may not:
+   a. copy, redistribute, sell, rent, lend, sublicense or publish the Software or any part of
+      it, in source or compiled form, except for the backup copies needed to use it;
+   b. modify the Software or create derivative works from it;
+   c. decompile, disassemble or otherwise attempt to obtain the source code, except to the
+      extent that applicable law allows this despite this restriction;
+   d. remove or alter copyright, licence or brand notices;
+   e. use the name "Tessera", its logo or its icon to identify other products or services.
+
+3. Ownership
+   The Software is licensed, not sold. The copyright holder keeps all rights, title and
+   interest in it. Files, content, images and data that you create with the Software belong
+   to you; the Software does not claim any right over them.
+
+4. Third-party services and components
+   The Software can send your requests to AI providers that you configure. Those services are
+   governed by their own terms and prices, and you are responsible for them and for your keys.
+   The Software includes open source components that remain under their own licences; see
+   LICENCES-TIERS.md. Nothing in this agreement restricts your rights under those
+   licences.
+
+5. No warranty
+   The Software is provided "as is", without warranty of any kind, express or implied,
+   including merchantability, fitness for a particular purpose and non-infringement. Content
+   produced by AI agents can be wrong; review it before you rely on it. AI agents
+   connected to the Software can act on a computer; you choose what they may control.
+
+6. Limitation of liability
+   To the extent permitted by law, the copyright holder is not liable for any indirect,
+   incidental or consequential damage, loss of data or loss of profit arising from the use of
+   the Software, and total liability is limited to the amount you paid for the Software.
+
+7. Termination
+   This licence ends automatically if you breach it. You must then stop using the Software and
+   delete all copies.
+
+8. Governing law
+   This agreement is governed by French law.
+
+Contact: the copyright holder, Wantre - https://github.com/Wantre
