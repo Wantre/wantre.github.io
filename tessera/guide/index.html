@@ -42,7 +42,7 @@
     <a href="../nouveautes/">Nouveautés</a>
     <a href="../en/guide/" hreflang="en" lang="en">English</a>
   </nav>
-  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Télécharger</a>
+  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe">Télécharger</a>
   <button id="menu" aria-label="Menu" aria-expanded="false"><svg class="glyphe" viewBox="0 0 19 19" width="22" height="22" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM4 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/></svg></button>
 </header>
 <main id="contenu" class="lecture">
@@ -51,6 +51,7 @@
   <a href="#piloter">Piloter et reprendre la main</a>
   <a href="#missions">Donner une mission</a>
   <a href="#brancher">Brancher une IA</a>
+  <a href="#comptes">Relier ton abonnement</a>
   <a href="#locaux">Modèles sur ton PC</a>
   <a href="#distance">Contrôler un PC à distance</a>
   <a href="#planifier">Missions planifiées</a>
@@ -75,7 +76,7 @@
 <tr><td>Contrôler un autre PC, ou te faire aider</td><td>Tessera sur les deux ordinateurs, rien d’autre</td></tr>
 </tbody></table></div>
 <ol>
-<li>Télécharge <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Tessera.exe</a> et lance-le. Le fichier n’est pas signé : si Windows affiche un avertissement, choisis « Informations complémentaires », puis « Exécuter quand même ».</li>
+<li>Télécharge <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe">Tessera.exe</a> et lance-le. Le fichier n’est pas signé : si Windows affiche un avertissement, choisis « Informations complémentaires », puis « Exécuter quand même ».</li>
 <li>L’installeur s’ouvre. Garde ou décoche le raccourci du bureau, puis clique « Installer ». Tessera se range dans ton compte Windows, sans demander de droits d’administrateur, et s’ouvre toute seule.</li>
 <li>La machine isolée a besoin de Docker. Coche la case dans l’installeur, ou fais-le plus tard depuis l’accueil : lis ses conditions, coche, clique « Installer la machine ». Windows te demande ton accord, et parfois un redémarrage.</li>
 <li>La machine se construit une seule fois, en quelques minutes. Ensuite elle est là pour de bon.</li>
@@ -172,6 +173,16 @@ headers = { "Authorization" = "Bearer TA_CLÉ" }</code></pre>
 <h3>Une IA en ligne, avec ta clé</h3>
 <p>Panneau Modèles, « Brancher un modèle ». Choisis le fournisseur, colle ta clé, teste. La clé reste sur ton PC et l’interface ne la montre plus jamais.</p>
 
+<h2 id="comptes">Relier ton abonnement</h2>
+<p>Tu paies déjà Claude, ChatGPT ou GitHub Copilot ? Tessera s’en sert directement, sans clé à copier.</p>
+<ol>
+<li>Ouvre Connexions depuis l’accueil. « Installer » télécharge le programme officiel du service, chez lui, dans une fenêtre que tu vois.</li>
+<li>« Se connecter » ouvre la page du service dans ton navigateur. Tu t’y identifies comme d’habitude. Si on te demande un code, Tessera te le montre.</li>
+<li>C’est prêt : choisis cette IA dans Discuter, ou sur l’écran d’un PC à distance.</li>
+</ol>
+<p>Tessera ne voit ni ton mot de passe, ni tes identifiants : le programme officiel les garde. Tes messages partent chez le service, et comptent dans les limites de ton abonnement.</p>
+<figure><img src="../media/comptes.webp" width="1600" height="1040" loading="lazy" alt="La page Connexions, avec Claude, ChatGPT et Copilot"></figure>
+
 <h2 id="locaux">Modèles sur ton PC</h2>
 <p>Un modèle local ne coûte rien à l’usage et garde tout chez toi. Tessera le répartit entre la carte graphique, la RAM et le SSD, ce qui permet d’en lancer de plus gros que ta carte.</p>
 <ol>
@@ -202,6 +213,11 @@ headers = { "Authorization" = "Bearer TA_CLÉ" }</code></pre>
 <li>L’autre personne ouvre le même panneau et tape les deux codes. Tu acceptes sa demande à l’écran.</li>
 </ol>
 <p>Un bandeau reste visible sur le PC partagé pendant toute la séance. Celui qui partage peut couper à tout moment, d’un clic.</p>
+<h3>Demander à ton IA d’agir sur l’autre PC</h3>
+<p>Une fois connecté, clique « Ton IA » au-dessus de l’écran. Tu écris ce qu’il faut faire, elle regarde, clique et règle sous tes yeux. Tu l’arrêtes d’un clic. La personne en face doit d’abord autoriser « Ses IA » à côté de ton nom.</p>
+<figure><img src="../media/ton-ia.webp" width="1600" height="1040" loading="lazy" alt="L’écran d’un PC à distance, avec le panneau Ton IA à droite"></figure>
+<h3>Confier ce PC à une autre IA</h3>
+<p>« Confier à une autre IA » copie un accès que Claude, ChatGPT ou une autre IA suit seule. Il n’existe que si la personne en face a activé « Toujours accessible » : son PC répond alors sans qu’elle accepte à chaque fois. Dès qu’elle le désactive, tous les accès donnés ainsi sont coupés.</p>
 <div class="avis"><p><strong>Personne d’honnête ne t’appelle pour te demander ces codes.</strong> Ni ta banque, ni Microsoft, ni ton opérateur. Si un inconnu te les demande, raccroche. À distance, il n’y a pas de machine isolée : c’est ton vrai PC.</p></div>
 
 

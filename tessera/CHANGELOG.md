@@ -1,5 +1,16 @@
 # Nouveautés
 
+## 0.4.0 — Tes IA dans Tessera, et tout en douceur
+
+2026-12-27
+
+- Relie ton abonnement Claude, ChatGPT ou GitHub Copilot sans clé à copier : tu te connectes sur la page du service, et c'est prêt.
+- Discute avec eux dans Discuter, à côté de tes modèles locaux.
+- Connecté à un autre PC ? Ouvre « Ton IA » : tu demandes, elle le fait sous tes yeux, et tu l'arrêtes quand tu veux.
+- Confie ce PC à une autre IA, si la personne en face a activé « Toujours accessible ». Elle peut tout couper d'un clic.
+- D'un menu à l'autre, les pages glissent et se posent en douceur. Panneaux, fenêtres et interrupteurs aussi.
+- Un réglage pour les animations : comme Windows, toujours, ou aucune.
+
 ## 0.3.0 — Un vrai installeur, et tout Tessera sans attendre
 
 2026-12-27

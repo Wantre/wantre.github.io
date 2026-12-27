@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe"><b>Download for Windows</b></a> ·
+  <a href="https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe"><b>Download for Windows</b></a> ·
   <a href="https://wantre.github.io/tessera/en/">Website</a> ·
   <a href="https://wantre.github.io/tessera/en/guide/">Guide</a> ·
   <a href="README.md">Français</a>
@@ -22,13 +22,14 @@
 - **Another PC, remotely.** An ID and a password. End-to-end encrypted, direct when the network allows. The owner picks the permissions, sees a banner the whole time, and cuts the link in one click. **Share** prepares a message for a person, or instructions an AI can follow by itself.
 - **Models bigger than your card.** Split across graphics card, RAM and SSD, then tuned by measuring on your own PC.
 - **A full home screen, with or without the machine.** Remote control, chat with a model running on your PC, connections, live PC status and settings, from the first launch.
+- **Your subscription, no key.** Connect Claude, ChatGPT or GitHub Copilot by signing in on the service's own page. Tessera uses their official program and never sees your credentials. Connected to someone's PC? Ask your AI to fix the setting there, while you watch.
 - **And** scheduled missions, reflexes that replay without AI, shared memory, WebGL, WebGPU, OpenGL and Vulkan, game mode, activity and token counts, one-click updates.
 
 The interface is in French for now.
 
 ## Get started
 
-1. [Download `Tessera.exe`](https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe) and run it. The file is not signed, so Windows may warn you: “More info”, then “Run anyway”.
+1. [Download `Tessera.exe`](https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe) and run it. The file is not signed, so Windows may warn you: “More info”, then “Run anyway”.
 2. The installer sets Tessera up in a few seconds, without administrator rights, then opens it.
 3. Install the isolated machine whenever you like: Tessera handles Docker with you.
 

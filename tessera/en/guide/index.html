@@ -42,7 +42,7 @@
     <a href="../../en/nouveautes/">What’s new</a>
     <a href="../../guide/" hreflang="fr" lang="fr">Français</a>
   </nav>
-  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Download</a>
+  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe">Download</a>
   <button id="menu" aria-label="Menu" aria-expanded="false"><svg class="glyphe" viewBox="0 0 19 19" width="22" height="22" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM4 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/></svg></button>
 </header>
 <main id="contenu" class="lecture">
@@ -51,6 +51,7 @@
   <a href="#piloter">Driving and taking over</a>
   <a href="#missions">Giving a mission</a>
   <a href="#brancher">Connecting an AI</a>
+  <a href="#comptes">Connecting your subscription</a>
   <a href="#locaux">Models on your PC</a>
   <a href="#distance">Controlling a remote PC</a>
   <a href="#planifier">Scheduled missions</a>
@@ -75,7 +76,7 @@
 <tr><td>Control another PC, or get help</td><td>Tessera on both computers, nothing else</td></tr>
 </tbody></table></div>
 <ol>
-<li>Download <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Tessera.exe</a> and run it. The file is not signed: if Windows shows a warning, choose “More info”, then “Run anyway”.</li>
+<li>Download <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe">Tessera.exe</a> and run it. The file is not signed: if Windows shows a warning, choose “More info”, then “Run anyway”.</li>
 <li>The installer opens. Keep or untick the desktop shortcut, then click “Installer”. Tessera goes into your Windows account without asking for administrator rights, and opens by itself.</li>
 <li>The isolated machine needs Docker. Tick the box in the installer, or do it later from the home screen: read its terms, tick, click “Installer la machine”. Windows asks for your approval, and sometimes for a restart.</li>
 <li>The machine is built only once, in a few minutes. After that it is there for good.</li>
@@ -172,6 +173,16 @@ headers = { "Authorization" = "Bearer YOUR_KEY" }</code></pre>
 <h3>An online AI, with your key</h3>
 <p>“Modèles” panel, “Brancher un modèle”. Pick the provider, paste your key, test it. The key stays on your PC and the interface never shows it again.</p>
 
+<h2 id="comptes">Connecting your subscription</h2>
+<p>Already paying for Claude, ChatGPT or GitHub Copilot? Tessera uses it directly, with no key to copy.</p>
+<ol>
+<li>Open “Connexions” from the home screen. “Installer” downloads the service’s official program, from its own site, in a window you can see.</li>
+<li>“Se connecter” opens the service’s page in your browser. Sign in as usual. If it asks for a code, Tessera shows it to you.</li>
+<li>Ready: pick that AI in “Discuter”, or on a remote PC’s screen.</li>
+</ol>
+<p>Tessera never sees your password or credentials: the official program keeps them. Your messages go to the service, and count toward your plan’s limits.</p>
+<figure><img src="../../media/comptes.webp" width="1600" height="1040" loading="lazy" alt="The Connexions page, with Claude, ChatGPT and Copilot"></figure>
+
 <h2 id="locaux">Models on your PC</h2>
 <p>A local model costs nothing to use and keeps everything with you. Tessera spreads it across graphics card, RAM and SSD, so you can run ones bigger than your card.</p>
 <ol>
@@ -202,6 +213,11 @@ headers = { "Authorization" = "Bearer YOUR_KEY" }</code></pre>
 <li>The other person opens the same panel and types both codes. You accept the request on screen.</li>
 </ol>
 <p>A banner stays visible on the shared PC for the whole session. Whoever shares can cut the link at any time, in one click.</p>
+<h3>Asking your AI to act on the other PC</h3>
+<p>Once connected, click “Ton IA” above the screen. Write what needs doing: it looks, clicks and changes settings before your eyes. Stop it in one click. The person on the other side must first allow “Ses IA” next to your name.</p>
+<figure><img src="../../media/ton-ia.webp" width="1600" height="1040" loading="lazy" alt="A remote PC’s screen, with the Ton IA panel on the right"></figure>
+<h3>Handing that PC to another AI</h3>
+<p>“Confier à une autre IA” copies an access that Claude, ChatGPT or another AI follows by itself. It only exists if the person on the other side turned on “Toujours accessible”: their PC then answers without them accepting each time. As soon as they turn it off, every access given this way is cut.</p>
 <div class="avis"><p><strong>No honest person calls you to ask for these codes.</strong> Not your bank, not Microsoft, not your phone company. If a stranger asks for them, hang up. In remote mode there is no isolated machine: it’s your real PC.</p></div>
 
 

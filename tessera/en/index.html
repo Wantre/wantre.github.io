@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="../css/site.css">
 <script>document.documentElement.classList.remove('sans-js')</script>
 <script type="module" src="../js/site.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tessera","description":"An isolated computer that Claude, ChatGPT, Gemini or a local model drives while you watch. Take over with one move. Free, for Windows.","url":"https://wantre.github.io/tessera/en/","image":"https://wantre.github.io/tessera/og-en.png","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Wantre","url":"https://github.com/Wantre"},"downloadUrl":"https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe","license":"https://wantre.github.io/tessera/en/licence/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tessera","description":"An isolated computer that Claude, ChatGPT, Gemini or a local model drives while you watch. Take over with one move. Free, for Windows.","url":"https://wantre.github.io/tessera/en/","image":"https://wantre.github.io/tessera/og-en.png","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Wantre","url":"https://github.com/Wantre"},"downloadUrl":"https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe","license":"https://wantre.github.io/tessera/en/licence/"}</script>
 </head>
 <body>
 <a class="saut" href="#contenu">Skip to content</a>
@@ -42,7 +42,7 @@
     <a href="../en/nouveautes/">What’s new</a>
     <a href="../" hreflang="fr" lang="fr">Français</a>
   </nav>
-  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Download</a>
+  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe">Download</a>
   <button id="menu" aria-label="Menu" aria-expanded="false"><svg class="glyphe" viewBox="0 0 19 19" width="22" height="22" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM4 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/></svg></button>
 </header>
 <canvas id="mosaique" aria-hidden="true"></canvas>
@@ -55,7 +55,7 @@
     <div class="texte">
       <h1>Give your AI a computer. Take it back any time.</h1>
       <p class="grand">Tessera opens an isolated machine on your PC, and your AI drives it while you watch: screen, browser, terminal, files. Move the mouse and you are driving.</p>
-      <div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Download for Windows</a><a class="btn" href="../en/guide/">Read the guide</a></div>
+      <div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe">Download for Windows</a><a class="btn" href="../en/guide/">Read the guide</a></div>
       <p class="note" style="margin-top:16px"><span data-version></span>Free. Windows 10 and 11.</p>
     </div>
   </div>
@@ -89,6 +89,7 @@
 
 <section class="dense" id="brancher">
   <div class="chapo"><h2>Connect the AI you already use</h2><p class="grand">They all get the same tools: look, click, type, browse, read and write files. The app gives you the line to copy, with your access key in it.</p></div>
+  <figure class="fenetre" style="margin-bottom:64px"><img src="../media/comptes.webp" width="1600" height="1040" loading="lazy" alt="The Connexions page, with Claude, ChatGPT and Copilot"><figcaption>Your Claude, ChatGPT or Copilot subscription works inside Tessera, with no key to copy. You sign in on the service’s own page.</figcaption></figure>
   <div data-onglets>
     <div class="onglets" role="tablist" aria-label="Pick an AI" hidden>
       <button role="tab" id="o1" aria-controls="p1">Claude Code</button><button role="tab" id="o2" aria-controls="p2">Claude (desktop)</button><button role="tab" id="o3" aria-controls="p3">ChatGPT and Codex</button><button role="tab" id="o4" aria-controls="p4">Gemini CLI</button><button role="tab" id="o5" aria-controls="p5">Cursor, LM Studio</button><button role="tab" id="o6" aria-controls="p6">Grok</button><button role="tab" id="o7" aria-controls="p7">Your own code</button>
@@ -179,6 +180,7 @@ headers = { "Authorization" = "Bearer YOUR_KEY" }</code></pre><div class="rang">
     </tbody></table>
   </div>
   <figure class="fenetre"><img src="../media/distance.webp" width="1024" height="600" loading="lazy" alt="A Windows PC driven remotely: text has just been typed in Notepad, and the banner stays at the top with its Couper button"><figcaption>A real Windows PC, driven from another machine over the internet. The banner stays on top, with its “Couper” (cut off) button.</figcaption></figure>
+  <figure class="fenetre"><img src="../media/ton-ia.webp" width="1600" height="1040" loading="lazy" alt="A remote PC’s screen, with the Ton IA panel on the right"><figcaption>“Ton IA”, next to the other PC’s screen: you ask, it does it before your eyes.</figcaption></figure>
 </section>
 
 
@@ -279,7 +281,7 @@ headers = { "Authorization" = "Bearer YOUR_KEY" }</code></pre><div class="rang">
 <section class="dense" id="installer">
   <div class="chapo"><h2>Ready in three steps</h2><p class="grand">64-bit Windows 10 or 11, and about 6 GB free. Remote control, local models and chat work even without Docker.</p></div>
   <ol class="etapes trois">
-    <li><h3>Download and run</h3><p>A single file, <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Tessera.exe</a>. It isn’t signed, so Windows may show a warning: “More info”, then “Run anyway”.</p></li>
+    <li><h3>Download and run</h3><p>A single file, <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe">Tessera.exe</a>. It isn’t signed, so Windows may show a warning: “More info”, then “Run anyway”.</p></li>
     <li><h3>Install in one click</h3><p>A few seconds, no administrator rights. Tessera goes to the Start menu and the desktop, then opens. The isolated machine and Docker can be installed right away or later, your choice.</p></li>
     <li><h3>Connect your AI</h3><p>The Connexions panel gives you the text to copy for Claude, ChatGPT, Gemini, Cursor or Grok.</p></li>
   </ol>
@@ -319,7 +321,7 @@ headers = { "Authorization" = "Bearer YOUR_KEY" }</code></pre><div class="rang">
 <section class="scene" id="fin" data-scene="sol" style="--h:130">
   <div class="plateau">
     <div class="ancre"></div>
-    <div class="texte"><h2 style="font-size:clamp(44px,7vw,116px)">Watch it work</h2><p class="grand">One file to download, one AI to connect.</p><div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Download for Windows</a><a class="btn" data-gh href="https://github.com/Wantre/wantre.github.io/tree/main/tessera#readme">See on GitHub</a></div></div>
+    <div class="texte"><h2 style="font-size:clamp(44px,7vw,116px)">Watch it work</h2><p class="grand">One file to download, one AI to connect.</p><div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe">Download for Windows</a><a class="btn" data-gh href="https://github.com/Wantre/wantre.github.io/tree/main/tessera#readme">See on GitHub</a></div></div>
   </div>
 </section>
 </main>

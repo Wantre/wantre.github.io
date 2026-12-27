@@ -1,37 +1,29 @@
 {
- "version": "0.3.0",
+ "version": "0.4.0",
  "date": "2026-12-27",
- "url": "https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe",
- "taille": 22856192,
- "sha256": "c41986838897795ca8c9ced2117e66ae501b22306e96b6f5aa8ef96083f2c012",
+ "url": "https://wantre.github.io/tessera/telechargements/0.4.0/Tessera.exe",
+ "taille": 23477760,
+ "sha256": "a1c1e2435013780889f046b94e6fc08163d924161611559d8f346f43f15b36e5",
  "titre": {
-  "fr": "Un vrai installeur, et tout Tessera sans attendre",
-  "en": "A real installer, and all of Tessera without waiting"
+  "fr": "Tes IA dans Tessera, et tout en douceur",
+  "en": "Your AIs inside Tessera, and everything in smooth motion"
  },
  "notes": {
   "fr": [
-   "Un installeur animé : quelques secondes, sans droits d’administrateur, puis Tessera est dans le menu Démarrer et sur le bureau.",
-   "Un accueil complet, même sans Docker : contrôle à distance, modèles, discussion, connexions, état du PC et réglages.",
-   "Discuter : parle à un modèle qui tourne sur ton PC. Rien n’en sort.",
-   "La machine isolée s’installe quand tu veux, et se construit pendant que tu fais autre chose.",
-   "Les mises à jour ne reconstruisent plus toute la machine : quelques secondes au lieu de plusieurs minutes.",
-   "Une fenêtre plus grande, et une interface qui s’adapte à la taille de ton écran.",
-   "Éteins la machine seule, remets-la à neuf, ou garde Docker prêt pour repartir plus vite.",
-   "Une page pour ton PC : carte graphique, mémoire et processeur en direct, et ce que Tessera utilise.",
-   "Une désinstallation propre, qui te laisse garder tes affaires ou tout effacer.",
-   "Les IA refusent un clic si la fenêtre visée a disparu entre-temps."
+   "Relie ton abonnement Claude, ChatGPT ou GitHub Copilot sans clé à copier : tu te connectes sur la page du service, et c'est prêt.",
+   "Discute avec eux dans Discuter, à côté de tes modèles locaux.",
+   "Connecté à un autre PC ? Ouvre « Ton IA » : tu demandes, elle le fait sous tes yeux, et tu l'arrêtes quand tu veux.",
+   "Confie ce PC à une autre IA, si la personne en face a activé « Toujours accessible ». Elle peut tout couper d'un clic.",
+   "D'un menu à l'autre, les pages glissent et se posent en douceur. Panneaux, fenêtres et interrupteurs aussi.",
+   "Un réglage pour les animations : comme Windows, toujours, ou aucune."
   ],
   "en": [
-   "An animated installer: a few seconds, no administrator rights, then Tessera is in the Start menu and on the desktop.",
-   "A full home screen, even without Docker: remote control, models, chat, connections, PC status and settings.",
-   "Chat: talk to a model running on your PC. Nothing leaves it.",
-   "The isolated machine installs whenever you like, and builds while you do something else.",
-   "Updates no longer rebuild the whole machine: seconds instead of several minutes.",
-   "A larger window, and an interface that adapts to your screen size.",
-   "Turn off the machine alone, reset it, or keep Docker ready to start faster.",
-   "A page for your PC: graphics card, memory and processor live, and what Tessera uses.",
-   "A clean uninstall that lets you keep your things or erase everything.",
-   "AIs refuse a click if the target window has disappeared in the meantime."
+   "Connect your Claude, ChatGPT or GitHub Copilot subscription with no key to copy: sign in on the service's own page, and it's ready.",
+   "Chat with them in Discuter, next to your local models.",
+   "Connected to another PC? Open “Ton IA”: you ask, it does it before your eyes, and you stop it whenever you want.",
+   "Hand that PC to another AI, if the person on the other side turned on “Toujours accessible”. They can cut everything off in one click.",
+   "From one menu to the next, pages glide and settle softly. Panels, windows and switches too.",
+   "A setting for animations: like Windows, always, or none."
   ]
  }
 }
