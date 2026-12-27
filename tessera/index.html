@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="./css/site.css">
 <script>document.documentElement.classList.remove('sans-js')</script>
 <script type="module" src="./js/site.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tessera","description":"Un ordinateur isolé que Claude, ChatGPT, Gemini ou un modèle local pilote sous tes yeux. Tu reprends la main d’un geste. Gratuit, pour Windows.","url":"https://wantre.github.io/tessera/","image":"https://wantre.github.io/tessera/og.png","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Wantre","url":"https://github.com/Wantre"},"downloadUrl":"https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe","license":"https://wantre.github.io/tessera/licence/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tessera","description":"Un ordinateur isolé que Claude, ChatGPT, Gemini ou un modèle local pilote sous tes yeux. Tu reprends la main d’un geste. Gratuit, pour Windows.","url":"https://wantre.github.io/tessera/","image":"https://wantre.github.io/tessera/og.png","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Wantre","url":"https://github.com/Wantre"},"downloadUrl":"https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe","license":"https://wantre.github.io/tessera/licence/"}</script>
 </head>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
@@ -42,7 +42,7 @@
     <a href="./nouveautes/">Nouveautés</a>
     <a href="./en/" hreflang="en" lang="en">English</a>
   </nav>
-  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Télécharger</a>
+  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Télécharger</a>
   <button id="menu" aria-label="Menu" aria-expanded="false"><svg class="glyphe" viewBox="0 0 19 19" width="22" height="22" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM4 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/></svg></button>
 </header>
 <canvas id="mosaique" aria-hidden="true"></canvas>
@@ -55,7 +55,7 @@
     <div class="texte">
       <h1>Donne un ordinateur à ton IA. Reprends-le quand tu veux.</h1>
       <p class="grand">Tessera ouvre sur ton PC une machine isolée que ton IA pilote sous tes yeux : écran, navigateur, terminal, fichiers. Bouge la souris, et c’est toi qui conduis.</p>
-      <div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Télécharger pour Windows</a><a class="btn" href="./guide/">Lire le guide</a></div>
+      <div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Télécharger pour Windows</a><a class="btn" href="./guide/">Lire le guide</a></div>
       <p class="note" style="margin-top:16px"><span data-version></span>Gratuit. Windows 10 et 11.</p>
     </div>
   </div>
@@ -277,13 +277,14 @@ headers = { "Authorization" = "Bearer TA_CLÉ" }</code></pre><div class="rang"><
 </section>
 
 <section class="dense" id="installer">
-  <div class="chapo"><h2>Prêt en trois étapes</h2><p class="grand">Windows 10 ou 11 en 64 bits, et environ 6 Go libres. Le contrôle à distance marche même sans Docker.</p></div>
+  <div class="chapo"><h2>Prêt en trois étapes</h2><p class="grand">Windows 10 ou 11 en 64 bits, et environ 6 Go libres. Le contrôle à distance, les modèles locaux et la discussion marchent même sans Docker.</p></div>
   <ol class="etapes trois">
-    <li><h3>Télécharge et lance</h3><p>Un seul fichier, <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Tessera.exe</a>. Il n’est pas signé, donc Windows peut afficher un avertissement : « Informations complémentaires », puis « Exécuter quand même ».</p></li>
-    <li><h3>Laisse-le s’installer</h3><p>Tessera vérifie ton PC. S’il manque Docker, il le télécharge sur le site officiel et l’installe avec toi, puis prépare la machine en quelques minutes.</p></li>
+    <li><h3>Télécharge et lance</h3><p>Un seul fichier, <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Tessera.exe</a>. Il n’est pas signé, donc Windows peut afficher un avertissement : « Informations complémentaires », puis « Exécuter quand même ».</p></li>
+    <li><h3>Installe en un clic</h3><p>Quelques secondes, sans droits d’administrateur. Tessera va dans le menu Démarrer et sur le bureau, puis s’ouvre. La machine isolée et Docker s’installent tout de suite ou plus tard, comme tu veux.</p></li>
     <li><h3>Branche ton IA</h3><p>Le panneau Connexions te donne le texte à copier pour Claude, ChatGPT, Gemini, Cursor ou Grok.</p></li>
   </ol>
-  <figure class="fenetre"><img src="./media/installation.webp" width="984" height="676" loading="lazy" alt="La fenêtre de Tessera sur Windows : « Il manque Docker », avec le bouton pour l’installer"><figcaption>La première ouverture, sur un Windows sans Docker.</figcaption></figure>
+  <figure class="fenetre"><img src="./media/installation.webp" width="1600" height="1040" loading="lazy" alt="L’installeur de Tessera : à gauche les étapes, à droite le logo qui se remplit"><figcaption>L’installeur. Le logo se remplit au rythme de ce qui est vraiment écrit sur ton disque.</figcaption></figure>
+  <figure class="fenetre"><img src="./media/accueil.webp" width="1600" height="1040" loading="lazy" alt="L’accueil de Tessera, sans la machine isolée : contrôle à distance, discussion, modèles, état du PC"><figcaption>L’accueil, dès la première minute : le contrôle à distance, les modèles et la discussion marchent sans Docker.</figcaption></figure>
 </section>
 
 <section class="dense" id="guide" style="padding-top:0">
@@ -318,7 +319,7 @@ headers = { "Authorization" = "Bearer TA_CLÉ" }</code></pre><div class="rang"><
 <section class="scene" id="fin" data-scene="sol" style="--h:130">
   <div class="plateau">
     <div class="ancre"></div>
-    <div class="texte"><h2 style="font-size:clamp(44px,7vw,116px)"><span style="white-space:nowrap">Regarde-la</span> travailler</h2><p class="grand">Un fichier à télécharger, une IA à brancher.</p><div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Télécharger pour Windows</a><a class="btn" data-gh href="https://github.com/Wantre/wantre.github.io/tree/main/tessera#readme">Voir sur GitHub</a></div></div>
+    <div class="texte"><h2 style="font-size:clamp(44px,7vw,116px)"><span style="white-space:nowrap">Regarde-la</span> travailler</h2><p class="grand">Un fichier à télécharger, une IA à brancher.</p><div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Télécharger pour Windows</a><a class="btn" data-gh href="https://github.com/Wantre/wantre.github.io/tree/main/tessera#readme">Voir sur GitHub</a></div></div>
   </div>
 </section>
 </main>

@@ -42,7 +42,7 @@
     <a href="../nouveautes/">Nouveautés</a>
     <a href="../en/guide/" hreflang="en" lang="en">English</a>
   </nav>
-  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Télécharger</a>
+  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Télécharger</a>
   <button id="menu" aria-label="Menu" aria-expanded="false"><svg class="glyphe" viewBox="0 0 19 19" width="22" height="22" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM4 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/></svg></button>
 </header>
 <main id="contenu" class="lecture">
@@ -75,12 +75,18 @@
 <tr><td>Contrôler un autre PC, ou te faire aider</td><td>Tessera sur les deux ordinateurs, rien d’autre</td></tr>
 </tbody></table></div>
 <ol>
-<li><a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Télécharge Tessera.exe</a> et range-le où tu veux.</li>
-<li>Double-clique dessus. Le fichier n’est pas signé, donc Windows peut afficher un avertissement : « Informations complémentaires », puis « Exécuter quand même ».</li>
-<li>Tessera vérifie ton PC. S’il manque Docker, lis ses conditions, coche la case et clique « Installer Docker » : il le prend sur le site officiel. Windows te demande ton accord, et parfois un redémarrage.</li>
-<li>La machine se prépare pendant quelques minutes, selon ta connexion. Les ouvertures suivantes prennent quelques secondes.</li>
+<li>Télécharge <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Tessera.exe</a> et lance-le. Le fichier n’est pas signé : si Windows affiche un avertissement, choisis « Informations complémentaires », puis « Exécuter quand même ».</li>
+<li>L’installeur s’ouvre. Garde ou décoche le raccourci du bureau, puis clique « Installer ». Tessera se range dans ton compte Windows, sans demander de droits d’administrateur, et s’ouvre toute seule.</li>
+<li>La machine isolée a besoin de Docker. Coche la case dans l’installeur, ou fais-le plus tard depuis l’accueil : lis ses conditions, coche, clique « Installer la machine ». Windows te demande ton accord, et parfois un redémarrage.</li>
+<li>La machine se construit une seule fois, en quelques minutes. Ensuite elle est là pour de bon.</li>
 </ol>
-<figure><img src="../media/installation.webp" width="984" height="676" loading="lazy" alt="La fenêtre « Il manque Docker », avec la case des conditions et le bouton Installer"></figure>
+<figure><img src="../media/installation.webp" width="1600" height="1040" loading="lazy" alt="L’installeur de Tessera"></figure>
+<h3 id="accueil">L’accueil, avec ou sans la machine</h3>
+<p>Tu n’as pas à attendre la machine. Depuis l’accueil, tu peux déjà contrôler un autre PC, installer un modèle local et discuter avec lui, voir ce que ton PC a dans le ventre et tout régler. Quand la machine est prête, « Ouvrir la machine » t’y emmène ; le bouton Accueil, dans son rail, te ramène.</p>
+<h3 id="relancer">Relancer plus vite</h3>
+<p>Après une veille, tu reprends en une seconde environ. Après un arrêt complet, l’accueil revient aussitôt et la machine suit dès que Docker a démarré, ce qui dépend de ton PC. Pour ne pas attendre Docker, coche « Garder Docker prêt » dans Réglages : il garde un peu de mémoire en échange.</p>
+<h3 id="desinstaller">Désinstaller</h3>
+<p>Depuis Réglages, ou depuis les Paramètres de Windows. Tu choisis de garder la machine, les modèles et les réglages pour une prochaine fois, ou de tout effacer.</p>
 <h3 id="arreter">Fermer, mettre en veille, tout arrêter</h3>
 <p>À la première fermeture, Tessera te demande quoi faire de ce qui tourne, puis s’en souvient. Le bouton d’arrêt, en haut de la fenêtre, permet de choisir autrement.</p>
 <ul>
@@ -174,6 +180,7 @@ headers = { "Authorization" = "Bearer TA_CLÉ" }</code></pre>
 <li>« Accorder à mon PC » essaie plusieurs répartitions et garde la plus rapide. Laisse ton PC tranquille pendant ce temps.</li>
 <li>« Lancer », puis choisis-le comme modèle principal.</li>
 </ol>
+<p>Pour lui parler directement, ouvre Discuter depuis l’accueil. La conversation reste sur ton PC.</p>
 <figure><img src="../media/app-modeles.webp" width="1600" height="1000" loading="lazy" alt="Le panneau Modèles, avec la liste des modèles et leur verdict pour ce PC"><figcaption>Capture faite avec une carte graphique simulée.</figcaption></figure>
 <h3>Lequel prendre</h3>
 <p>Le modèle conseillé selon la mémoire de ta carte et ta RAM. Le <a href="../#modeles">simulateur</a> donne le détail et la vitesse estimée.</p>
@@ -236,6 +243,7 @@ headers = { "Authorization" = "Bearer TA_CLÉ" }</code></pre>
 
 <h2 id="majs">Mises à jour</h2>
 <p>Quand une version sort, Tessera te le signale. Accepte : il la télécharge, contrôle qu’elle est intacte, s’installe et redémarre. Tes projets, tes réglages et tes modèles restent en place. Attends la fin d’une mission avant d’accepter. Les changements sont dans les <a href="../nouveautes/">nouveautés</a>.</p>
+<p>Tu viens d’une version sans installeur ? Après la mise à jour, clique « Installer Tessera » sur l’accueil : elle rejoint le menu Démarrer, et ta machine est reprise telle quelle.</p>
 
 <h2 id="depannage">Quand ça bloque</h2>
 <div class="tab"><table><thead><tr><th>Ce que tu vois</th><th>Ce que tu peux faire</th></tr></thead><tbody>

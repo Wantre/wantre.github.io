@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://wantre.github.io/tessera/nouveautes/"><img alt="Version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-9cc4ff?style=flat-square&labelColor=000000"></a>
+  <a href="https://wantre.github.io/tessera/nouveautes/"><img alt="Version 0.3.0" src="https://img.shields.io/badge/version-0.3.0-9cc4ff?style=flat-square&labelColor=000000"></a>
   <img alt="Windows 10 et 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-ebe8e1?style=flat-square&labelColor=000000">
   <img alt="Gratuit" src="https://img.shields.io/badge/prix-gratuit-ffb86b?style=flat-square&labelColor=000000">
   <img alt="MCP" src="https://img.shields.io/badge/MCP-compatible-9cc4ff?style=flat-square&labelColor=000000">
 </p>
 
 <p align="center">
-  <a href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe"><b>Télécharger pour Windows</b></a> ·
+  <a href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe"><b>Télécharger pour Windows</b></a> ·
   <a href="https://wantre.github.io/tessera/">Le site</a> ·
   <a href="https://wantre.github.io/tessera/guide/">Le guide</a> ·
   <a href="https://wantre.github.io/tessera/nouveautes/">Nouveautés</a> ·
@@ -43,16 +43,23 @@ Un identifiant, un mot de passe, et tu vois l'écran de l'autre. Tu conduis, ou 
 ### Des modèles plus gros que ta carte
 Tessera répartit un modèle entre carte graphique, mémoire et SSD, te montre où va chaque morceau, puis mesure plusieurs répartitions sur ton PC pour garder la plus rapide.
 
+### Un accueil complet, avec ou sans la machine
+<img src="media/accueil.webp" alt="L'accueil de Tessera avant l'installation de la machine isolée" width="100%">
+
+Contrôle à distance, discussion avec un modèle qui tourne chez toi, connexions, état de ton PC en direct et réglages : tout est là dès la première ouverture. La machine isolée s'installe quand tu veux.
+
 ### Et aussi
 Missions planifiées · réflexes rejoués sans IA · mémoire commune à toutes tes IA · WebGL, WebGPU, OpenGL et Vulkan pour les jeux et la 3D · mode jeu · activité et jetons jour par jour · mises à jour en un clic.
 
 ## Démarrer
 
-1. [Télécharge `Tessera.exe`](https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe) et lance-le. Le fichier n'est pas signé : Windows peut afficher un avertissement. « Informations complémentaires », puis « Exécuter quand même ».
-2. Tessera vérifie ton PC et installe ce qui manque avec toi, Docker compris.
-3. Branche ton IA depuis le panneau **Connexions**.
+1. [Télécharge `Tessera.exe`](https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe) et lance-le. Le fichier n'est pas signé : Windows peut afficher un avertissement. « Informations complémentaires », puis « Exécuter quand même ».
+2. L'installeur pose Tessera en quelques secondes, sans droits d'administrateur, puis l'ouvre.
+3. Installe la machine isolée quand tu veux : Tessera s'occupe de Docker avec toi.
 
-Le contrôle à distance marche même sans Docker.
+<img src="media/installation.webp" alt="L'installeur de Tessera, avec le logo qui se remplit" width="100%">
+
+Le contrôle à distance, les modèles locaux et la discussion marchent même sans Docker.
 
 **Il te faut** Windows 10 ou 11 en 64 bits et environ 6 Go libres. Pour un gros modèle local, compte 8 Go de carte graphique et 32 Go de mémoire.
 

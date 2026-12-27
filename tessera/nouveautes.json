@@ -1,5 +1,39 @@
 [
   {
+    "version": "0.3.0",
+    "date": "2026-12-27",
+    "titre": {
+      "fr": "Un vrai installeur, et tout Tessera sans attendre",
+      "en": "A real installer, and all of Tessera without waiting"
+    },
+    "points": {
+      "fr": [
+        "Un installeur animé : quelques secondes, sans droits d’administrateur, puis Tessera est dans le menu Démarrer et sur le bureau.",
+        "Un accueil complet, même sans Docker : contrôle à distance, modèles, discussion, connexions, état du PC et réglages.",
+        "Discuter : parle à un modèle qui tourne sur ton PC. Rien n’en sort.",
+        "La machine isolée s’installe quand tu veux, et se construit pendant que tu fais autre chose.",
+        "Les mises à jour ne reconstruisent plus toute la machine : quelques secondes au lieu de plusieurs minutes.",
+        "Une fenêtre plus grande, et une interface qui s’adapte à la taille de ton écran.",
+        "Éteins la machine seule, remets-la à neuf, ou garde Docker prêt pour repartir plus vite.",
+        "Une page pour ton PC : carte graphique, mémoire et processeur en direct, et ce que Tessera utilise.",
+        "Une désinstallation propre, qui te laisse garder tes affaires ou tout effacer.",
+        "Les IA refusent un clic si la fenêtre visée a disparu entre-temps."
+      ],
+      "en": [
+        "An animated installer: a few seconds, no administrator rights, then Tessera is in the Start menu and on the desktop.",
+        "A full home screen, even without Docker: remote control, models, chat, connections, PC status and settings.",
+        "Chat: talk to a model running on your PC. Nothing leaves it.",
+        "The isolated machine installs whenever you like, and builds while you do something else.",
+        "Updates no longer rebuild the whole machine: seconds instead of several minutes.",
+        "A larger window, and an interface that adapts to your screen size.",
+        "Turn off the machine alone, reset it, or keep Docker ready to start faster.",
+        "A page for your PC: graphics card, memory and processor live, and what Tessera uses.",
+        "A clean uninstall that lets you keep your things or erase everything.",
+        "AIs refuse a click if the target window has disappeared in the meantime."
+      ]
+    }
+  },
+  {
     "version": "0.2.0",
     "date": "2026-12-26",
     "titre": {

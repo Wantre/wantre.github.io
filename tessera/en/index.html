@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="../css/site.css">
 <script>document.documentElement.classList.remove('sans-js')</script>
 <script type="module" src="../js/site.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tessera","description":"An isolated computer that Claude, ChatGPT, Gemini or a local model drives while you watch. Take over with one move. Free, for Windows.","url":"https://wantre.github.io/tessera/en/","image":"https://wantre.github.io/tessera/og-en.png","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Wantre","url":"https://github.com/Wantre"},"downloadUrl":"https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe","license":"https://wantre.github.io/tessera/en/licence/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tessera","description":"An isolated computer that Claude, ChatGPT, Gemini or a local model drives while you watch. Take over with one move. Free, for Windows.","url":"https://wantre.github.io/tessera/en/","image":"https://wantre.github.io/tessera/og-en.png","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Wantre","url":"https://github.com/Wantre"},"downloadUrl":"https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe","license":"https://wantre.github.io/tessera/en/licence/"}</script>
 </head>
 <body>
 <a class="saut" href="#contenu">Skip to content</a>
@@ -42,7 +42,7 @@
     <a href="../en/nouveautes/">What’s new</a>
     <a href="../" hreflang="fr" lang="fr">Français</a>
   </nav>
-  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Download</a>
+  <a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Download</a>
   <button id="menu" aria-label="Menu" aria-expanded="false"><svg class="glyphe" viewBox="0 0 19 19" width="22" height="22" fill="currentColor" aria-hidden="true"><path opacity="0.14" d="M4 0h3v3h-3zM0 4h3v3h-3zM4 4h3v3h-3zM8 4h3v3h-3zM12 4h3v3h-3zM16 4h3v3h-3zM4 8h3v3h-3zM0 12h3v3h-3zM4 12h3v3h-3zM8 12h3v3h-3zM12 12h3v3h-3zM16 12h3v3h-3zM4 16h3v3h-3z"/><path opacity="1.00" d="M0 0h3v3h-3zM8 0h3v3h-3zM12 0h3v3h-3zM16 0h3v3h-3zM0 8h3v3h-3zM8 8h3v3h-3zM12 8h3v3h-3zM16 8h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM12 16h3v3h-3zM16 16h3v3h-3z"/></svg></button>
 </header>
 <canvas id="mosaique" aria-hidden="true"></canvas>
@@ -55,7 +55,7 @@
     <div class="texte">
       <h1>Give your AI a computer. Take it back any time.</h1>
       <p class="grand">Tessera opens an isolated machine on your PC, and your AI drives it while you watch: screen, browser, terminal, files. Move the mouse and you are driving.</p>
-      <div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Download for Windows</a><a class="btn" href="../en/guide/">Read the guide</a></div>
+      <div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Download for Windows</a><a class="btn" href="../en/guide/">Read the guide</a></div>
       <p class="note" style="margin-top:16px"><span data-version></span>Free. Windows 10 and 11.</p>
     </div>
   </div>
@@ -277,13 +277,14 @@ headers = { "Authorization" = "Bearer YOUR_KEY" }</code></pre><div class="rang">
 </section>
 
 <section class="dense" id="installer">
-  <div class="chapo"><h2>Ready in three steps</h2><p class="grand">64-bit Windows 10 or 11, and about 6 GB free. Remote control works even without Docker.</p></div>
+  <div class="chapo"><h2>Ready in three steps</h2><p class="grand">64-bit Windows 10 or 11, and about 6 GB free. Remote control, local models and chat work even without Docker.</p></div>
   <ol class="etapes trois">
-    <li><h3>Download and run</h3><p>A single file, <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Tessera.exe</a>. It isn’t signed, so Windows may show a warning: “More info”, then “Run anyway”.</p></li>
-    <li><h3>Let it set itself up</h3><p>Tessera checks your PC. If Docker is missing, it downloads it from the official site and installs it with you, then prepares the machine in a few minutes.</p></li>
+    <li><h3>Download and run</h3><p>A single file, <a data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Tessera.exe</a>. It isn’t signed, so Windows may show a warning: “More info”, then “Run anyway”.</p></li>
+    <li><h3>Install in one click</h3><p>A few seconds, no administrator rights. Tessera goes to the Start menu and the desktop, then opens. The isolated machine and Docker can be installed right away or later, your choice.</p></li>
     <li><h3>Connect your AI</h3><p>The Connexions panel gives you the text to copy for Claude, ChatGPT, Gemini, Cursor or Grok.</p></li>
   </ol>
-  <figure class="fenetre"><img src="../media/installation.webp" width="984" height="676" loading="lazy" alt="The Tessera window on Windows: “Il manque Docker”, with the button that installs it"><figcaption>First launch, on a Windows PC without Docker.</figcaption></figure>
+  <figure class="fenetre"><img src="../media/installation.webp" width="1600" height="1040" loading="lazy" alt="The Tessera installer: the steps on the left, the logo filling up on the right"><figcaption>The installer. The logo fills up at the pace of what is really written to your disk.</figcaption></figure>
+  <figure class="fenetre"><img src="../media/accueil.webp" width="1600" height="1040" loading="lazy" alt="The Tessera home screen without the isolated machine: remote control, chat, models, PC status"><figcaption>The home screen from the first minute: remote control, models and chat work without Docker.</figcaption></figure>
 </section>
 
 <section class="dense" id="guide" style="padding-top:0">
@@ -318,7 +319,7 @@ headers = { "Authorization" = "Bearer YOUR_KEY" }</code></pre><div class="rang">
 <section class="scene" id="fin" data-scene="sol" style="--h:130">
   <div class="plateau">
     <div class="ancre"></div>
-    <div class="texte"><h2 style="font-size:clamp(44px,7vw,116px)">Watch it work</h2><p class="grand">One file to download, one AI to connect.</p><div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe">Download for Windows</a><a class="btn" data-gh href="https://github.com/Wantre/wantre.github.io/tree/main/tessera#readme">See on GitHub</a></div></div>
+    <div class="texte"><h2 style="font-size:clamp(44px,7vw,116px)">Watch it work</h2><p class="grand">One file to download, one AI to connect.</p><div class="actions"><a class="btn plein" data-dl download="Tessera.exe" href="https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe">Download for Windows</a><a class="btn" data-gh href="https://github.com/Wantre/wantre.github.io/tree/main/tessera#readme">See on GitHub</a></div></div>
   </div>
 </section>
 </main>

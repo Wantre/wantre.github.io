@@ -1,5 +1,20 @@
 # Nouveautés
 
+## 0.3.0 — Un vrai installeur, et tout Tessera sans attendre
+
+2026-12-27
+
+- Un installeur animé : quelques secondes, sans droits d’administrateur, puis Tessera est dans le menu Démarrer et sur le bureau.
+- Un accueil complet, même sans Docker : contrôle à distance, modèles, discussion, connexions, état du PC et réglages.
+- Discuter : parle à un modèle qui tourne sur ton PC. Rien n’en sort.
+- La machine isolée s’installe quand tu veux, et se construit pendant que tu fais autre chose.
+- Les mises à jour ne reconstruisent plus toute la machine : quelques secondes au lieu de plusieurs minutes.
+- Une fenêtre plus grande, et une interface qui s’adapte à la taille de ton écran.
+- Éteins la machine seule, remets-la à neuf, ou garde Docker prêt pour repartir plus vite.
+- Une page pour ton PC : carte graphique, mémoire et processeur en direct, et ce que Tessera utilise.
+- Une désinstallation propre, qui te laisse garder tes affaires ou tout effacer.
+- Les IA refusent un clic si la fenêtre visée a disparu entre-temps.
+
 ## 0.2.0 — Une vraie application, et le contrôle à distance
 
 2026-12-26

@@ -1,35 +1,37 @@
 {
- "version": "0.2.0",
- "date": "2026-12-26",
- "url": "https://wantre.github.io/tessera/telechargements/0.2.0/Tessera.exe",
- "taille": 22333440,
- "sha256": "95618873f4c656687b683e635041e2dde1da69fae5f37a17ca2a12edae3b3400",
+ "version": "0.3.0",
+ "date": "2026-12-27",
+ "url": "https://wantre.github.io/tessera/telechargements/0.3.0/Tessera.exe",
+ "taille": 22856192,
+ "sha256": "c41986838897795ca8c9ced2117e66ae501b22306e96b6f5aa8ef96083f2c012",
  "titre": {
-  "fr": "Une vraie application, et le contrôle à distance",
-  "en": "A real app, and remote control"
+  "fr": "Un vrai installeur, et tout Tessera sans attendre",
+  "en": "A real installer, and all of Tessera without waiting"
  },
  "notes": {
   "fr": [
-   "À distance : pilote un autre PC avec un identifiant et un mot de passe, à la main ou avec ton IA. Celui qui partage choisit les droits et coupe quand il veut.",
-   "Partager : un bouton prépare le message pour quelqu’un, ou les instructions pour une IA. Le code dure une fois, une heure, un jour, ou sans limite.",
-   "Une vraie fenêtre Windows, avec son ouverture animée. Plus de terminal ni d’onglet de navigateur.",
-   "Installation guidée : si Docker manque, Tessera l’installe avec toi.",
-   "À la fermeture, tout arrêter, mettre en veille ou laisser tourner : c’est toi qui choisis.",
-   "La 3D marche dans la machine : WebGL, WebGPU, OpenGL et Vulkan, avec un mode jeu.",
-   "Missions planifiées, et un panneau Activité qui montre qui a travaillé et combien de jetons ont servi.",
-   "Mises à jour en un clic, vérifiées avant d’être installées.",
-   "Nouveau logo : un T dont une tesselle s’est détachée, celle que tu prends en main."
+   "Un installeur animé : quelques secondes, sans droits d’administrateur, puis Tessera est dans le menu Démarrer et sur le bureau.",
+   "Un accueil complet, même sans Docker : contrôle à distance, modèles, discussion, connexions, état du PC et réglages.",
+   "Discuter : parle à un modèle qui tourne sur ton PC. Rien n’en sort.",
+   "La machine isolée s’installe quand tu veux, et se construit pendant que tu fais autre chose.",
+   "Les mises à jour ne reconstruisent plus toute la machine : quelques secondes au lieu de plusieurs minutes.",
+   "Une fenêtre plus grande, et une interface qui s’adapte à la taille de ton écran.",
+   "Éteins la machine seule, remets-la à neuf, ou garde Docker prêt pour repartir plus vite.",
+   "Une page pour ton PC : carte graphique, mémoire et processeur en direct, et ce que Tessera utilise.",
+   "Une désinstallation propre, qui te laisse garder tes affaires ou tout effacer.",
+   "Les IA refusent un clic si la fenêtre visée a disparu entre-temps."
   ],
   "en": [
-   "Remote: drive another PC with an ID and a password, by hand or with your AI. Whoever shares picks the permissions and can cut the link at any time.",
-   "Share: one button prepares the message for a person, or the instructions for an AI. The code lasts one use, one hour, one day, or until you reset it.",
-   "A real Windows window with an animated opening. No more terminal or browser tab.",
-   "Guided setup: if Docker is missing, Tessera installs it with you.",
-   "When you close it: stop everything, sleep, or keep running. Your choice.",
-   "3D works inside the machine: WebGL, WebGPU, OpenGL and Vulkan, with a game mode.",
-   "Scheduled missions, and an Activity panel showing who worked and how many tokens were used.",
-   "One-click updates, checked before they are installed.",
-   "New logo: a T with one tile broken loose, the one you take in hand."
+   "An animated installer: a few seconds, no administrator rights, then Tessera is in the Start menu and on the desktop.",
+   "A full home screen, even without Docker: remote control, models, chat, connections, PC status and settings.",
+   "Chat: talk to a model running on your PC. Nothing leaves it.",
+   "The isolated machine installs whenever you like, and builds while you do something else.",
+   "Updates no longer rebuild the whole machine: seconds instead of several minutes.",
+   "A larger window, and an interface that adapts to your screen size.",
+   "Turn off the machine alone, reset it, or keep Docker ready to start faster.",
+   "A page for your PC: graphics card, memory and processor live, and what Tessera uses.",
+   "A clean uninstall that lets you keep your things or erase everything.",
+   "AIs refuse a click if the target window has disappeared in the meantime."
   ]
  }
 }
